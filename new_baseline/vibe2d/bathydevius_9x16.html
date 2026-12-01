@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 540px; height: 960px; overflow: hidden;
+    background: #09121e;
+    font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', sans-serif;
+  }
+  #stage {
+    position: relative; width: 540px; height: 960px; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 42%, #152840 0%, #0c1828 56%, #070e18 100%);
+  }
+  #cam { position: absolute; inset: 0; transform-origin: 50% 46%; }
+  svg#scene { position: absolute; inset: 0; width: 540px; height: 960px; display: block; }
+  #vignette {
+    position: absolute; inset: 0; pointer-events: none; z-index: 8;
+    background: radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(4,8,14,0.65) 100%);
+  }
+  #cut-veil { position: absolute; inset: 0; background: #050910; opacity: 0; pointer-events: none; z-index: 15; }
+  /* Top Series Pill (matching 20k-like viral layout!) */
+  #pill {
+    position: absolute; top: 44px; left: 50%; transform: translateX(-50%); z-index: 12;
+    padding: 5px 18px; border-radius: 999px; background: rgba(8, 16, 28, 0.78);
+    border: 1px solid rgba(130, 210, 245, 0.35);
+    color: #cde8f8; font-size: 14px; font-weight: 800; letter-spacing: 1px; white-space: nowrap;
+  }
+  /* Big Punchy 3-5 Char Hook Title (Top Center, Gold Gradient!) */
+  #hook {
+    position: absolute; top: 88px; left: 50%; transform: translateX(-50%); z-index: 12;
+    width: 92%; text-align: center; font-size: 52px; font-weight: 900; letter-spacing: 2px;
+    background: linear-gradient(180deg, #fff2b2 0%, #f5be44 58%, #db821c 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.88));
+    white-space: nowrap;
+  }
+  /* Crisp Rounded Dark-Glass Subtitle Box (Positioned cleanly above Douyin bottom UI!) */
+  #sub-box {
+    position: absolute; top: 735px; left: 50%; transform: translateX(-50%); z-index: 12;
+    width: 90%; padding: 14px 14px; border-radius: 16px;
+    background: rgba(8, 15, 26, 0.84); border: 1.5px solid rgba(120, 200, 240, 0.25);
+    text-align: center; color: #f4f8fc; font-size: 19px; font-weight: 800; line-height: 1.38; white-space: nowrap;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.55);
+  }
+  /* Case Progress Bar Anchor (continuity across all 8 beats!) */
+  #progress-wrap {
+    position: absolute; top: 836px; left: 50%; transform: translateX(-50%); z-index: 12;
+    width: 72%; display: flex; align-items: center; gap: 10px;
+    color: rgba(170, 212, 240, 0.82); font-size: 13px; font-weight: 700; letter-spacing: 1px;
+  }
+  #prog-track { flex: 1; height: 5px; background: rgba(160, 205, 235, 0.2); border-radius: 3px; overflow: hidden; }
+  #prog-fill { height: 100%; width: 12%; background: linear-gradient(90deg, #52d2f4, #f5be44); border-radius: 3px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="cam">
+    <svg id="scene" viewBox="0 0 540 960" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="coneBlue" x1="0.5" y1="0" x2="0.5" y2="1">
+          <stop offset="0%" stop-color="#cceeff" stop-opacity="0.34"/>
+          <stop offset="65%" stop-color="#60b8e4" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="#1c5078" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="coneWarm" x1="0.5" y1="0" x2="0.5" y2="1">
+          <stop offset="0%" stop-color="#ffe8b0" stop-opacity="0.30"/>
+          <stop offset="100%" stop-color="#c88430" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="bioGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#7ef2ff" stop-opacity="0.60"/>
+          <stop offset="55%" stop-color="#2ca4d4" stop-opacity="0.20"/>
+          <stop offset="100%" stop-color="#104468" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="hoodGrad" cx="42%" cy="38%" r="62%">
+          <stop offset="0%" stop-color="#68c2e6" stop-opacity="0.65"/>
+          <stop offset="65%" stop-color="#2c6084" stop-opacity="0.76"/>
+          <stop offset="100%" stop-color="#14304a" stop-opacity="0.90"/>
+        </radialGradient>
+        <clipPath id="splitTop"><polygon points="0,0 540,0 540,425 0,485"/></clipPath>
+        <clipPath id="splitBot"><polygon points="0,493 540,433 540,960 0,960"/></clipPath>
+      </defs>
+
+      <!-- Subtle Underwater Depth Grid + Drifting Marine Snow -->
+      <g id="marine-snow" opacity="0.55"></g>
+
+      <!-- ==================== S1 (0-5s): 有头立问 — 24年深海悬案！ ==================== -->
+      <g id="s1">
+        <polygon points="150,0 390,0 500,760 40,760" fill="url(#coneBlue)"/>
+        <!-- Sonar rings -->
+        <circle id="s1-r1" cx="270" cy="455" r="90" fill="none" stroke="#f5be44" stroke-width="2.5" opacity="0"/>
+        <circle id="s1-r2" cx="270" cy="455" r="140" fill="none" stroke="#62d2f4" stroke-width="1.8" opacity="0"/>
+        <!-- Cute Expressive Mystery Mollusc Hero! -->
+        <g id="s1-slug" transform="translate(270, 455)">
+          <ellipse cx="0" cy="0" rx="150" ry="100" fill="url(#bioGlow)" opacity="0.65"/>
+          <g id="s1-tail"><path d="M52 0 Q125 -38 172 -20 Q150 -4 176 6 Q146 18 170 34 Q118 42 52 14 Z" fill="#225072" stroke="#d4f2ff" stroke-width="2.2"/></g>
+          <ellipse cx="4" cy="4" rx="68" ry="30" fill="rgba(56,122,166,0.74)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <ellipse cx="-6" cy="4" rx="24" ry="13" fill="#e06a48"/>
+          <ellipse cx="18" cy="8" rx="15" ry="9" fill="#f0ae48"/>
+          <path d="M-42 -20 C-110 -78 -155 -40 -155 6 C-155 52 -108 82 -40 30 Z" fill="url(#hoodGrad)" stroke="#eefaff" stroke-width="2.5"/>
+          <!-- Cute expressive eyes (20k-like playful acting!) -->
+          <circle cx="-62" cy="-8" r="8" fill="#ffffff"/>
+          <circle cx="-64" cy="-8" r="4" fill="#101824"/>
+          <circle cx="-42" cy="-10" r="8" fill="#ffffff"/>
+          <circle cx="-44" cy="-10" r="4" fill="#101824"/>
+          <!-- Floating Question Marks -->
+          <text id="s1-q1" x="-95" y="-85" fill="#fce088" font-size="42" font-weight="900">?</text>
+          <text id="s1-q2" x="70" y="-75" fill="#76e4ff" font-size="34" font-weight="900">?</text>
+        </g>
+        <!-- Year counter badge 2000 -> 2024 -->
+        <g transform="translate(270, 625)">
+          <rect x="-138" y="-22" width="276" height="44" rx="22" fill="rgba(10,22,36,0.85)" stroke="#f5be44" stroke-width="2"/>
+          <text id="s1-yr" x="0" y="7" text-anchor="middle" fill="#fce088" font-size="22" font-weight="900">2000 年 · 首次目击</text>
+        </g>
+      </g>
+
+      <!-- ==================== S2 (5-10s): 线索1 — 三个离谱拼接器官透视扫描！ ==================== -->
+      <g id="s2" visibility="hidden">
+        <!-- Vertical Cyan Scanner Beam sweeping left to right -->
+        <rect id="s2-scan" x="40" y="210" width="54" height="460" fill="url(#coneBlue)" opacity="0.8"/>
+        <line id="s2-scanline" x1="67" y1="210" x2="67" y2="670" stroke="#78f0ff" stroke-width="3"/>
+        <g transform="translate(275, 455) scale(1.05)">
+          <path d="M52 0 Q125 -38 172 -20 Q150 -4 176 6 Q146 18 170 34 Q118 42 52 14 Z" fill="#225072" stroke="#d4f2ff" stroke-width="2.2"/>
+          <ellipse cx="4" cy="4" rx="68" ry="30" fill="rgba(56,122,166,0.74)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <ellipse cx="-6" cy="4" rx="24" ry="13" fill="#e06a48"/>
+          <path d="M-42 -20 C-110 -78 -155 -40 -155 6 C-155 52 -108 82 -40 30 Z" fill="url(#hoodGrad)" stroke="#eefaff" stroke-width="2.5"/>
+          <!-- Muscular snail foot glowing warm gold -->
+          <rect x="-32" y="30" width="66" height="12" rx="6" fill="#e8be8c" stroke="#fff2d6" stroke-width="2"/>
+          <!-- Smug blinking eyes -->
+          <path d="M-68 -8 Q-62 -14 -56 -8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <path d="M-48 -10 Q-42 -16 -36 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <!-- 3 Callout Pins synced to 3 bell plucks! -->
+        <g id="s2-p1" opacity="0">
+          <circle cx="150" cy="420" r="10" fill="#78f0ff"/>
+          <line x1="150" y1="420" x2="150" y2="295" stroke="#78f0ff" stroke-width="2.5"/>
+          <rect x="44" y="255" width="185" height="40" rx="8" fill="#10283c" stroke="#78f0ff" stroke-width="2"/>
+          <text x="136" y="282" text-anchor="middle" fill="#e8faff" font-size="19" font-weight="900">① 捕蝇草巨罩</text>
+        </g>
+        <g id="s2-p2" opacity="0">
+          <circle cx="425" cy="455" r="10" fill="#f5be44"/>
+          <line x1="425" y1="455" x2="425" y2="335" stroke="#f5be44" stroke-width="2.5"/>
+          <rect x="322" y="295" width="180" height="40" rx="8" fill="#10283c" stroke="#f5be44" stroke-width="2"/>
+          <text x="412" y="322" text-anchor="middle" fill="#fce088" font-size="19" font-weight="900">② 手掌状尾鳍</text>
+        </g>
+        <g id="s2-p3" opacity="0">
+          <circle cx="275" cy="492" r="10" fill="#f08256"/>
+          <line x1="275" y1="492" x2="275" y2="590" stroke="#f08256" stroke-width="2.5"/>
+          <rect x="175" y="590" width="200" height="40" rx="8" fill="#10283c" stroke="#f08256" stroke-width="2"/>
+          <text x="275" y="617" text-anchor="middle" fill="#ffd8c4" font-size="19" font-weight="900">③ 蜗牛肌肉足</text>
+        </g>
+      </g>
+
+      <!-- ==================== S3 (10-15s): 线索2 — 三连红叉否决错误猜想！(卡3记鼓点) ==================== -->
+      <g id="s3" visibility="hidden">
+        <!-- 3 Specimen Guess Cards slammed with giant Red X stamps on beats 2, 4, 6! -->
+        <g id="s3-c1" transform="translate(115, 360)">
+          <rect x="-72" y="-92" width="144" height="184" rx="14" fill="#182a3e" stroke="#6aa4c8" stroke-width="2.5"/>
+          <!-- Jellyfish silhouette -->
+          <path d="M-36 -8 Q0 -62 36 -8 Z" fill="#68b8e6" stroke="#d8f4ff" stroke-width="2"/>
+          <path d="M-20 -6 Q-24 22 -16 42 M0 -6 Q4 24 -2 44 M20 -6 Q24 22 18 42" stroke="#98d8f8" stroke-width="3" fill="none"/>
+          <text x="0" y="74" text-anchor="middle" fill="#dceaf6" font-size="22" font-weight="900">水母？</text>
+          <g id="s3-x1" opacity="0"><line x1="-45" y1="-45" x2="45" y2="45" stroke="#ee3c38" stroke-width="11" stroke-linecap="round"/><line x1="45" y1="-45" x2="-45" y2="45" stroke="#ee3c38" stroke-width="11" stroke-linecap="round"/></g>
+        </g>
+        <g id="s3-c2" transform="translate(270, 360)">
+          <rect x="-72" y="-92" width="144" height="184" rx="14" fill="#182a3e" stroke="#6aa4c8" stroke-width="2.5"/>
+          <!-- Squid silhouette -->
+          <polygon points="0,-58 -26,-8 26,-8" fill="#d87654" stroke="#ffe0cc" stroke-width="2"/>
+          <rect x="-18" y="-10" width="36" height="32" rx="8" fill="#d87654"/>
+          <path d="M-12 22 L-16 48 M0 22 L0 52 M12 22 L16 48" stroke="#f0a284" stroke-width="3"/>
+          <text x="0" y="74" text-anchor="middle" fill="#dceaf6" font-size="22" font-weight="900">鱿鱼？</text>
+          <g id="s3-x2" opacity="0"><line x1="-45" y1="-45" x2="45" y2="45" stroke="#ee3c38" stroke-width="11" stroke-linecap="round"/><line x1="45" y1="-45" x2="-45" y2="45" stroke="#ee3c38" stroke-width="11" stroke-linecap="round"/></g>
+        </g>
+        <g id="s3-c3" transform="translate(425, 360)">
+          <rect x="-72" y="-92" width="144" height="184" rx="14" fill="#182a3e" stroke="#6aa4c8" stroke-width="2.5"/>
+          <!-- Sea squirt / snail silhouette -->
+          <circle cx="0" cy="-4" r="32" fill="#8862b8" stroke="#e4d4ff" stroke-width="2"/>
+          <circle cx="0" cy="-4" r="16" fill="none" stroke="#e4d4ff" stroke-width="2.5"/>
+          <text x="0" y="74" text-anchor="middle" fill="#dceaf6" font-size="22" font-weight="900">蜗牛？</text>
+          <g id="s3-x3" opacity="0"><line x1="-45" y1="-45" x2="45" y2="45" stroke="#ee3c38" stroke-width="11" stroke-linecap="round"/><line x1="45" y1="-45" x2="-45" y2="45" stroke="#ee3c38" stroke-width="11" stroke-linecap="round"/></g>
+        </g>
+        <!-- Hero shrugging underneath -->
+        <g id="s3-hero" transform="translate(270, 585) scale(0.85)">
+          <path d="M48 0 Q112 -32 152 -18 Q134 -4 156 6 Q130 16 150 30 Q105 36 48 12 Z" fill="#225072" stroke="#d4f2ff" stroke-width="2.2"/>
+          <ellipse cx="4" cy="4" rx="62" ry="28" fill="rgba(56,122,166,0.78)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <path d="M-38 -18 C-98 -68 -140 -34 -140 6 C-140 46 -96 72 -36 26 Z" fill="url(#hoodGrad)" stroke="#eefaff" stroke-width="2.5"/>
+          <circle cx="-58" cy="-6" r="7" fill="#fff"/><circle cx="-56" cy="-8" r="3.5" fill="#111"/>
+          <circle cx="-38" cy="-8" r="7" fill="#fff"/><circle cx="-36" cy="-10" r="3.5" fill="#111"/>
+        </g>
+      </g>
+
+      <!-- ==================== S4 (15-20s): 破案揭晓 — 标本罐测 DNA + 单开新科！(致敬2万赞名场面!) ==================== -->
+      <g id="s4" visibility="hidden">
+        <polygon points="170,0 370,0 440,720 100,720" fill="url(#coneBlue)" opacity="0.7"/>
+        <!-- Glowing Specimen Jar with Hero inside -->
+        <g transform="translate(270, 520)">
+          <rect x="-92" y="-115" width="184" height="220" rx="22" fill="rgba(42,102,148,0.42)" stroke="#88d4f4" stroke-width="3.5"/>
+          <rect x="-100" y="-134" width="200" height="24" rx="6" fill="#3a4c5e" stroke="#a6c4dc" stroke-width="2"/>
+          <!-- Hero smiling happily inside specimen jar -->
+          <g transform="translate(8, 8) scale(0.62)">
+            <path d="M48 0 Q112 -32 152 -18 Q134 -4 156 6 Q130 16 150 30 Q105 36 48 12 Z" fill="#225072" stroke="#d4f2ff" stroke-width="2.5"/>
+            <ellipse cx="4" cy="4" rx="62" ry="28" fill="rgba(56,122,166,0.8)" stroke="#e4f6ff" stroke-width="2.5"/>
+            <ellipse cx="-6" cy="4" rx="22" ry="12" fill="#e06a48"/>
+            <path d="M-38 -18 C-98 -68 -140 -34 -140 6 C-140 46 -96 72 -36 26 Z" fill="url(#hoodGrad)" stroke="#eefaff" stroke-width="2.8"/>
+            <path d="M-64 -6 Q-58 -14 -52 -6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M-44 -8 Q-38 -16 -32 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <!-- Rising Animated Colorful DNA Double Helix! -->
+        <g id="s4-dna" transform="translate(270, 355)"></g>
+        <!-- Golden New-Family Crown Stamp at t = 17.5s! -->
+        <g id="s4-badge" transform="translate(270, 665)" opacity="0">
+          <rect x="-190" y="-26" width="380" height="52" rx="10" fill="#102032" stroke="#f5be44" stroke-width="3"/>
+          <text x="0" y="8" text-anchor="middle" fill="#fce088" font-size="22" font-weight="900">海蛞蝓全新科 · Bathydeviidae</text>
+        </g>
+      </g>
+
+      <!-- ==================== S5 (20-25s): 为什么长这样1 — 上下斜切分屏对比！ ==================== -->
+      <g id="s5" visibility="hidden">
+        <!-- TOP HALF: Ordinary Sea Slug crawling on shallow coral seafloor -->
+        <g clip-path="url(#splitTop)">
+          <rect x="0" y="0" width="540" height="500" fill="#1a2634"/>
+          <polygon points="140,140 400,140 470,500 70,500" fill="url(#coneWarm)" opacity="0.6"/>
+          <path d="M0 390 Q150 370 300 392 T540 375 L540 500 L0 500 Z" fill="#2e2422" stroke="#6e5a50" stroke-width="2"/>
+          <g id="s5-normal" transform="translate(250, 376)">
+            <path d="M-60 14 Q-50 -16 0 -14 Q52 -12 65 14 Z" fill="#e07c38" stroke="#fae2c4" stroke-width="2"/>
+            <line x1="-38" y1="-8" x2="-46" y2="-28" stroke="#fae2c4" stroke-width="3" stroke-linecap="round"/>
+            <line x1="-24" y1="-10" x2="-28" y2="-30" stroke="#fae2c4" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <text x="270" y="242" text-anchor="middle" fill="#f0d4a8" font-size="20" font-weight="900">普通海蛞蝓 · 贴着海底爬</text>
+        </g>
+        <!-- BOTTOM HALF: Bathydevius swimming freely in 4000m open abyss -->
+        <g clip-path="url(#splitBot)">
+          <rect x="0" y="420" width="540" height="540" fill="#081322"/>
+          <g id="s5-dlines" stroke="rgba(105,190,235,0.22)" stroke-width="1.5"></g>
+          <g id="s5-abyss" transform="translate(275, 580) scale(0.88)">
+            <ellipse cx="0" cy="0" rx="140" ry="85" fill="url(#bioGlow)" opacity="0.6"/>
+            <path d="M48 0 Q112 -32 152 -18 Q134 -4 156 6 Q130 16 150 30 Q105 36 48 12 Z" fill="#225072" stroke="#d4f2ff" stroke-width="2.2"/>
+            <ellipse cx="4" cy="4" rx="62" ry="28" fill="rgba(56,122,166,0.78)" stroke="#e4f6ff" stroke-width="2.2"/>
+            <ellipse cx="-6" cy="4" rx="22" ry="12" fill="#e06a48"/>
+            <path d="M-38 -18 C-98 -68 -140 -34 -140 6 C-140 46 -96 72 -36 26 Z" fill="url(#hoodGrad)" stroke="#eefaff" stroke-width="2.5"/>
+          </g>
+          <text x="270" y="692" text-anchor="middle" fill="#7ee4ff" font-size="20" font-weight="900">新物种 · 悬浮 4000 米无底深水</text>
+        </g>
+        <!-- Glowing Golden Diagonal Divider -->
+        <line x1="0" y1="489" x2="540" y2="429" stroke="#f5be44" stroke-width="4.5"/>
+      </g>
+
+      <!-- ==================== S6 (25-30s): 为什么长这样2 — 9cm 捕蝇草巨罩一口吞虾！(卡27.5s重鼓!) ==================== -->
+      <g id="s6" visibility="hidden">
+        <polygon points="150,0 390,0 490,740 50,740" fill="url(#coneBlue)" opacity="0.5"/>
+        <g id="s6-slug" transform="translate(310, 455) scale(0.96)">
+          <ellipse cx="-30" cy="0" rx="165" ry="110" fill="url(#bioGlow)" opacity="0.55"/>
+          <g id="s6-tail"><path d="M52 0 Q120 -36 165 -20 Q142 -4 168 6 Q140 16 162 32 Q112 40 52 14 Z" fill="#204a68" stroke="#c8ecff" stroke-width="2.2"/></g>
+          <ellipse cx="6" cy="4" rx="64" ry="29" fill="rgba(54,116,158,0.74)" stroke="#d8f2ff" stroke-width="2.2"/>
+          <ellipse cx="-2" cy="4" rx="24" ry="13" fill="#e06a48"/>
+          <g id="s6-top" transform="translate(-44, -12)"><path d="M0 0 C-68 -86 -152 -68 -166 -6 C-122 -12 -62 -6 0 10 Z" fill="url(#hoodGrad)" stroke="#eaf8ff" stroke-width="2.5"/></g>
+          <g id="s6-bot" transform="translate(-44, 16)"><path d="M0 0 C-68 86 -152 68 -166 6 C-122 12 -62 6 0 -10 Z" fill="url(#hoodGrad)" stroke="#eaf8ff" stroke-width="2.5"/></g>
+          <circle id="s6-ring" cx="-122" cy="4" r="22" fill="none" stroke="#7ef2ff" stroke-width="3.5" opacity="0"/>
+        </g>
+        <!-- Mysid Shrimp Prey -->
+        <g id="s6-shrimp" transform="translate(70, 458)">
+          <path d="M-24 -4 Q0 -13 22 -2 Q8 9 -20 6 Z" fill="#f27a54" stroke="#ffe4cc" stroke-width="1.8"/>
+          <path d="M-24 -2 L-40 -10 M-24 2 L-38 9" stroke="#ffe4cc" stroke-width="2"/>
+          <path d="M20 -4 Q40 -16 54 -8 M20 0 Q42 9 56 4" fill="none" stroke="#ffe4cc" stroke-width="1.6"/>
+          <circle cx="15" cy="-4" r="2.8" fill="#111"/>
+          <text id="s6-bang" x="0" y="-24" text-anchor="middle" fill="#fce088" font-size="28" font-weight="900" opacity="0">!!</text>
+        </g>
+      </g>
+
+      <!-- ==================== S7 (30-35s): 为什么长这样3 — 断尾发光诱饵逃生！(卡32.5s钟声!) ==================== -->
+      <g id="s7" visibility="hidden">
+        <!-- Deep-sea Predator Fish -->
+        <g id="s7-pred" transform="translate(80, 470) scale(0.88)">
+          <path d="M-110 -8 Q-30 -62 84 -24 L112 -6 L78 16 Q-24 58 -110 10 L-156 38 L-140 0 L-156 -38 Z" fill="#1e2a38" stroke="#9eb8d2" stroke-width="2.2"/>
+          <polygon points="74,-14 84,-2 92,-12 100,0 106,-6 90,10 78,2" fill="#eef4f8"/>
+          <circle cx="56" cy="-14" r="6.5" fill="#f05848"/>
+        </g>
+        <!-- Hero Bathydevius -->
+        <g id="s7-slug" transform="translate(335, 460) scale(0.82)">
+          <ellipse id="s7-bio" cx="0" cy="0" rx="165" ry="105" fill="url(#bioGlow)" opacity="0.25"/>
+          <path d="M48 0 Q112 -32 152 -18 Q134 -4 156 6 Q130 16 150 30 Q105 36 48 12 Z" fill="#204a68" stroke="#c8ecff" stroke-width="2.2"/>
+          <ellipse cx="4" cy="4" rx="62" ry="28" fill="rgba(56,120,162,0.76)" stroke="#d8f2ff" stroke-width="2.2"/>
+          <path d="M-38 -18 C-98 -68 -140 -34 -140 6 C-140 46 -96 72 -36 26 Z" fill="url(#hoodGrad)" stroke="#e4f6ff" stroke-width="2.5"/>
+          <path d="M-64 -6 Q-58 -14 -52 -6" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+        <!-- Detached Glowing Tail-Finger Decoy -->
+        <g id="s7-decoy" transform="translate(360, 495)" opacity="0">
+          <circle cx="0" cy="0" r="46" fill="url(#bioGlow)" opacity="0.92"/>
+          <ellipse cx="0" cy="0" rx="18" ry="8" fill="#88f4ff" stroke="#ffffff" stroke-width="2"/>
+          <circle id="s7-dring" cx="0" cy="0" r="24" fill="none" stroke="#7ef2ff" stroke-width="2.5"/>
+        </g>
+      </g>
+
+      <!-- ==================== S8 (35-40s): 有尾回扣落点 — 破案了！改写教科书！ ==================== -->
+      <g id="s8" visibility="hidden">
+        <polygon points="150,0 390,0 500,740 40,740" fill="url(#coneBlue)" opacity="0.65"/>
+        <!-- Victory Golden Aura Ring -->
+        <circle id="s8-aura" cx="270" cy="435" r="145" fill="none" stroke="#f5be44" stroke-width="3" stroke-dasharray="10,8"/>
+        <g id="s8-slug" transform="translate(270, 435)">
+          <ellipse cx="0" cy="0" rx="160" ry="105" fill="url(#bioGlow)" opacity="0.65"/>
+          <!-- Golden Crown on Head (Payoff Rhyme!) -->
+          <polygon points="-76,-58 -68,-88 -54,-66 -42,-92 -30,-66 -18,-86 -12,-58" fill="#f5be44" stroke="#fff2b2" stroke-width="2"/>
+          <path d="M52 0 Q125 -38 172 -20 Q150 -4 176 6 Q146 18 170 34 Q118 42 52 14 Z" fill="#225072" stroke="#d4f2ff" stroke-width="2.2"/>
+          <ellipse cx="4" cy="4" rx="68" ry="30" fill="rgba(56,122,166,0.78)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <ellipse cx="-6" cy="4" rx="24" ry="13" fill="#e06a48"/>
+          <ellipse cx="18" cy="8" rx="15" ry="9" fill="#f0ae48"/>
+          <path d="M-42 -20 C-110 -78 -155 -40 -155 6 C-155 52 -108 82 -40 30 Z" fill="url(#hoodGrad)" stroke="#eefaff" stroke-width="2.5"/>
+          <path d="M-68 -8 Q-62 -16 -56 -8" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M-48 -10 Q-42 -18 -36 -10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+        <!-- Final Species Case-Closed Plaque -->
+        <g id="s8-plaque" transform="translate(270, 625)" opacity="0">
+          <rect x="-200" y="-32" width="400" height="64" rx="12" fill="rgba(10,22,36,0.92)" stroke="#f5be44" stroke-width="2.5"/>
+          <text x="0" y="-4" text-anchor="middle" fill="#fce088" font-size="20" font-weight="900">Bathydevius caudactylus</text>
+          <text x="0" y="21" text-anchor="middle" fill="#a8d8f0" font-size="15" font-weight="700">2024 MBARI · 独立新科 · 1013–4009米</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div id="vignette"></div>
+  <div id="cut-veil"></div>
+  <div id="pill">Vibe 知识大赏 · 怪奇新发现</div>
+  <div id="hook">它是谁？！</div>
+  <div id="sub-box">深海抓到一只透明怪兽，科学家困惑了24年</div>
+  <div id="progress-wrap">
+    <span id="prog-txt">线索 1/8</span>
+    <div id="prog-track"><div id="prog-fill"></div></div>
+  </div>
+</div>
+
+<script>
+const clamp01 = v => Math.max(0, Math.min(1, v));
+const easeOutExpo = t => t >= 1 ? 1 : 1 - Math.pow(2, -10 * clamp01(t));
+const easeOutBack = t => { const x = clamp01(t) - 1; const c1 = 1.6, c3 = c1 + 1; return 1 + c3*x*x*x + c1*x*x; };
+const easeInOutCubic = t => { t = clamp01(t); return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2; };
+
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs = {}) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  return n;
+}
+
+// Marine snow particles
+const snowG = document.getElementById('marine-snow');
+const snowData = [];
+for (let i = 0; i < 32; i++) {
+  const x = (i * 97) % 540, y = (i * 131) % 960, r = 1.2 + (i % 3) * 0.8;
+  const c = el('circle', { cx: x, cy: y, r, fill: '#b8dcf4', opacity: (0.22 + (i % 4) * 0.12).toFixed(2) });
+  snowG.appendChild(c); snowData.push({ el: c, y, sp: 22 + (i % 5) * 9 });
+}
+
+// S5 depth lines
+const s5DL = document.getElementById('s5-dlines');
+for (let i = 0; i < 8; i++) s5DL.appendChild(el('line', { x1: 0, y1: 440 + i * 65, x2: 540, y2: 440 + i * 65 }));
+
+// S4 DNA rungs (10 colorful rungs rising cleanly above specimen jar!)
+const dnaG = document.getElementById('s4-dna');
+const dnaColors = ['#58e0ff', '#f5be44', '#ff6e6e', '#76e878'];
+const dnaRungs = [];
+for (let i = 0; i < 10; i++) {
+  const g = el('g');
+  const ln = el('line', { x1: -44, y1: 0, x2: 44, y2: 0, stroke: dnaColors[i % 4], 'stroke-width': 6, 'stroke-linecap': 'round' });
+  const cL = el('circle', { cx: -44, cy: 0, r: 6.5, fill: '#eaf6ff' });
+  const cR = el('circle', { cx: 44, cy: 0, r: 6.5, fill: '#eaf6ff' });
+  g.appendChild(ln); g.appendChild(cL); g.appendChild(cR);
+  dnaG.appendChild(g);
+  dnaRungs.push({ g, ln, cL, cR, idx: i });
+}
+
+// 8 Shots × 5.00s exact (2 bars @ 96.0 BPM = 40.00s total!)
+const SHOTS = [
+  { id: 's1', t0: 0.0,  t1: 5.0,  hook: '它是谁？！', sub: '深海抓到一只透明怪兽，科学家困惑了24年',       prog: '悬案 1/8', pct: 12 },
+  { id: 's2', t0: 5.0,  t1: 10.0, hook: '四不像！',   sub: '长着捕蝇草大嘴、手掌尾鳍，却还有蜗牛的脚',     prog: '线索 2/8', pct: 25 },
+  { id: 's3', t0: 10.0, t1: 15.0, hook: '都不是！',   sub: '像水母、像鱿鱼、像蜗牛，结果全被红叉否决',     prog: '排错 3/8', pct: 38 },
+  { id: 's4', t0: 15.0, t1: 20.0, hook: '测出 DNA！', sub: '直到测完基因才惊呆：它竟是一只海蛞蝓！',       prog: '揭秘 4/8', pct: 50 },
+  { id: 's5', t0: 20.0, t1: 25.0, hook: '反着活！',   sub: '普通海蛞蝓贴海底爬，它却住进4000米深水',      prog: '演化 5/8', pct: 63 },
+  { id: 's6', t0: 25.0, t1: 30.0, hook: '一口吞！',   sub: '张开9厘米透明巨罩，像捕蝇草猛然合拢吞虾',      prog: '捕食 6/8', pct: 75 },
+  { id: 's7', t0: 30.0, t1: 35.0, hook: '断尾跑！',   sub: '遇天敌点亮蓝光，脱落发光尾指当诱饵逃生',       prog: '逃生 7/8', pct: 88 },
+  { id: 's8', t0: 35.0, t1: 40.0, hook: '破案了！',   sub: '首个深海游动海蛞蝓，彻底改写软体动物教科书！', prog: '结案 8/8', pct: 100 },
+];
+
+const camEl = document.getElementById('cam');
+const hookEl = document.getElementById('hook');
+const subEl = document.getElementById('sub-box');
+const progTxt = document.getElementById('prog-txt');
+const progFill = document.getElementById('prog-fill');
+const cutVeil = document.getElementById('cut-veil');
+
+window.__seek = function(t) {
+  snowData.forEach(s => {
+    const ny = (s.y - t * s.sp) % 960;
+    s.el.setAttribute('cy', ny < 0 ? ny + 960 : ny);
+  });
+
+  let active = SHOTS[SHOTS.length - 1];
+  for (const s of SHOTS) {
+    document.getElementById(s.id).setAttribute('visibility', (t >= s.t0 && t < s.t1) ? 'visible' : 'hidden');
+    if (t >= s.t0 && t < s.t1) active = s;
+  }
+  const lt = t - active.t0;
+  const u = clamp01(lt / 5.0);
+
+  // Beat-synced dark shutter dip on cuts
+  let veil = 0;
+  for (const s of SHOTS) {
+    if (s.t0 > 0) {
+      const d = Math.abs(t - s.t0);
+      if (d < 0.08) veil = Math.max(veil, (1 - d / 0.08) * 0.68);
+    }
+  }
+  cutVeil.style.opacity = veil.toFixed(3);
+
+  // Emil spring hook entrance
+  hookEl.textContent = active.hook;
+  subEl.textContent = active.sub;
+  progTxt.textContent = active.prog;
+  progFill.style.width = active.pct + '%';
+  const eh = easeOutBack(lt / 0.38);
+  hookEl.style.transform = `translateX(-50%) scale(${(0.82 + 0.18 * eh).toFixed(3)})`;
+  hookEl.style.opacity = clamp01(lt / 0.18).toFixed(3);
+
+  let camScale = 1.0, camX = 0, camY = 0;
+
+  if (active.id === 's1') {
+    camScale = 1.0 + u * 0.05;
+    const yr = Math.round(2000 + easeInOutCubic(u) * 24);
+    document.getElementById('s1-yr').textContent = yr < 2024 ? `${yr} 年 · 仍在困惑中…` : `2024 年 · 150+次目击`;
+    document.getElementById('s1-slug').setAttribute('transform', `translate(270, ${455 + Math.sin(t * 3.4) * 14}) rotate(${Math.sin(t * 3.4) * 4})`);
+    document.getElementById('s1-tail').setAttribute('transform', `rotate(${Math.sin(t * 6) * 14}, 52, 6)`);
+    // Sonar rings synced to 0.0s & 2.5s sonar pings!
+    const rPhase = (lt % 2.5) / 1.8;
+    const r1 = document.getElementById('s1-r1'), r2 = document.getElementById('s1-r2');
+    r1.setAttribute('r', 80 + easeOutExpo(rPhase) * 120);
+    r1.setAttribute('opacity', (rPhase < 1 ? Math.sin(rPhase * Math.PI) * 0.85 : 0).toFixed(3));
+    r2.setAttribute('r', 110 + easeOutExpo(rPhase) * 140);
+    r2.setAttribute('opacity', (rPhase < 1 ? Math.sin(rPhase * Math.PI) * 0.5 : 0).toFixed(3));
+
+  } else if (active.id === 's2') {
+    // Scanner beam sweeps across hero synced to 3 bell plucks at lt = 0.625, 1.875, 3.125!
+    const sx = 75 + easeInOutCubic(clamp01(lt / 3.8)) * 390;
+    document.getElementById('s2-scan').setAttribute('x', sx - 27);
+    document.getElementById('s2-scanline').setAttribute('x1', sx);
+    document.getElementById('s2-scanline').setAttribute('x2', sx);
+    document.getElementById('s2-p1').setAttribute('opacity', easeOutExpo((lt - 0.625) / 0.3).toFixed(3));
+    document.getElementById('s2-p2').setAttribute('opacity', easeOutExpo((lt - 1.875) / 0.3).toFixed(3));
+    document.getElementById('s2-p3').setAttribute('opacity', easeOutExpo((lt - 3.125) / 0.3).toFixed(3));
+
+  } else if (active.id === 's3') {
+    // 3 Giant Red-X Stamps slam down on exact beats (lt = 0.625, 1.875, 3.125)!
+    [0.625, 1.875, 3.125].forEach((bt, idx) => {
+      const xEl = document.getElementById(`s3-x${idx + 1}`);
+      if (lt >= bt) {
+        const su = clamp01((lt - bt) / 0.22);
+        const sc = 1.65 - 0.65 * easeOutBack(su);
+        xEl.setAttribute('opacity', '1');
+        xEl.setAttribute('transform', `scale(${sc.toFixed(3)})`);
+        if (lt - bt < 0.16) camY = Math.sin((lt - bt) * 80) * 5;
+      } else {
+        xEl.setAttribute('opacity', '0');
+      }
+    });
+    document.getElementById('s3-hero').setAttribute('transform', `translate(270, ${585 + Math.sin(t * 4) * 8}) scale(0.85)`);
+
+  } else if (active.id === 's4') {
+    // Animated Colorful DNA Double Helix rising from jar (lt = 0.625..2.5s) -> Golden New Family reveal at lt = 2.50s!
+    const rise = easeOutExpo(clamp01((lt - 0.4) / 2.0));
+    dnaRungs.forEach((d, i) => {
+      const y = -i * 21 * rise;
+      const w = Math.cos(t * 5.2 + i * 0.62) * 44;
+      d.g.setAttribute('transform', `translate(0, ${y.toFixed(1)})`);
+      d.g.setAttribute('opacity', (rise > i * 0.08 ? 1 : 0).toString());
+      d.ln.setAttribute('x1', (-w).toFixed(1)); d.ln.setAttribute('x2', w.toFixed(1));
+      d.cL.setAttribute('cx', (-w).toFixed(1)); d.cR.setAttribute('cx', w.toFixed(1));
+    });
+    const bEl = document.getElementById('s4-badge');
+    if (lt >= 2.50) {
+      const bu = easeOutBack(clamp01((lt - 2.50) / 0.4));
+      bEl.setAttribute('opacity', '1');
+      bEl.setAttribute('transform', `translate(270, 665) scale(${(0.75 + 0.25 * bu).toFixed(3)})`);
+    } else {
+      bEl.setAttribute('opacity', '0');
+    }
+
+  } else if (active.id === 's5') {
+    // Top-Bottom Diagonal Split-Screen: normal crawls slowly on seabed; abyssal hero glides dynamically!
+    document.getElementById('s5-normal').setAttribute('transform', `translate(${205 + u * 95}, 376)`);
+    document.getElementById('s5-dlines').setAttribute('transform', `translate(0, ${(t * 90) % 65})`);
+    document.getElementById('s5-abyss').setAttribute('transform', `translate(275, ${585 + Math.sin(t * 3.8) * 24}) rotate(${Math.cos(t * 3.8) * 7}) scale(0.88)`);
+
+  } else if (active.id === 's6') {
+    // Venus-flytrap SNAP SHUT at lt = 2.50s (exact Bar 12 beat 1 -> 27.50s!)
+    const snapT = lt - 2.50;
+    const shrimp = document.getElementById('s6-shrimp');
+    const bang = document.getElementById('s6-bang');
+    const topF = document.getElementById('s6-top');
+    const botF = document.getElementById('s6-bot');
+    const ring = document.getElementById('s6-ring');
+    if (snapT < 0) {
+      const au = lt / 2.50;
+      shrimp.setAttribute('transform', `translate(${65 + easeInOutCubic(au) * 145}, ${458 + Math.sin(lt * 9) * 8})`);
+      bang.setAttribute('opacity', '0');
+      topF.setAttribute('transform', `translate(-44, -12) rotate(${18 * easeOutExpo(au)})`);
+      botF.setAttribute('transform', `translate(-44, 16) rotate(${-18 * easeOutExpo(au)})`);
+      document.getElementById('s6-slug').setAttribute('transform', `translate(315, ${455 + Math.sin(t * 3) * 6}) scale(0.96)`);
+      ring.setAttribute('opacity', '0');
+    } else {
+      const su = clamp01(snapT / 0.30);
+      const jet = easeOutExpo(clamp01((snapT - 0.1) / 1.5));
+      if (snapT < 0.25) { camX = Math.sin(snapT * 85) * 6; camY = Math.cos(snapT * 75) * 4; }
+      const sx = 315 + jet * 62;
+      document.getElementById('s6-slug').setAttribute('transform', `translate(${sx}, 455) scale(0.96)`);
+      const ca = -26 * easeOutBack(su);
+      topF.setAttribute('transform', `translate(-44, -12) rotate(${18 + ca * 1.45})`);
+      botF.setAttribute('transform', `translate(-44, 16) rotate(${-18 - ca * 1.45})`);
+      shrimp.setAttribute('transform', `translate(${sx - 115 + Math.sin(t * 30) * 5}, ${458 + Math.cos(t * 26) * 4}) scale(0.82)`);
+      bang.setAttribute('opacity', '1');
+      const ru = clamp01(snapT / 0.8);
+      ring.setAttribute('r', 22 + easeOutExpo(ru) * 130);
+      ring.setAttribute('opacity', (Math.sin(ru * Math.PI) * 0.9).toFixed(3));
+    }
+    document.getElementById('s6-tail').setAttribute('transform', `rotate(${Math.sin(t * 7) * 14}, 52, 6)`);
+
+  } else if (active.id === 's7') {
+    // Predator lunges -> Detach glowing tail finger at lt = 2.50s (exact Bar 14 beat 1 -> 32.50s)!
+    const dt = lt - 2.50;
+    const pred = document.getElementById('s7-pred');
+    const slug = document.getElementById('s7-slug');
+    const bio = document.getElementById('s7-bio');
+    const dec = document.getElementById('s7-decoy');
+    const dr = document.getElementById('s7-dring');
+    if (dt < 0) {
+      const au = lt / 2.50;
+      pred.setAttribute('transform', `translate(${60 + easeInOutCubic(au) * 145}, ${475 + Math.sin(lt * 7) * 7}) scale(0.88)`);
+      slug.setAttribute('transform', `translate(335, 460) scale(0.82)`);
+      slug.setAttribute('opacity', '1');
+      bio.setAttribute('opacity', (0.2 + clamp01((lt - 1.4) / 0.8) * 0.75).toFixed(3));
+      dec.setAttribute('opacity', '0');
+    } else {
+      const eu = clamp01(dt / 2.3);
+      const dx = 375 - easeOutExpo(eu) * 90, dy = 490 + easeOutExpo(eu) * 75;
+      dec.setAttribute('opacity', '1');
+      dec.setAttribute('transform', `translate(${dx}, ${dy}) rotate(${dt * 50})`);
+      dr.setAttribute('r', 22 + ((dt * 55) % 48));
+      dr.setAttribute('opacity', (1 - ((dt * 55) % 48) / 48).toFixed(2));
+      pred.setAttribute('transform', `translate(${205 + easeOutExpo(eu) * 70}, ${475 + easeOutExpo(eu) * 85}) rotate(${easeOutExpo(eu) * 20}) scale(0.88)`);
+      bio.setAttribute('opacity', (0.9 * (1 - clamp01(dt / 0.5))).toFixed(3));
+      slug.setAttribute('transform', `translate(${335 + easeInOutCubic(eu) * 125}, ${460 - easeInOutCubic(eu) * 155}) rotate(-22) scale(0.82)`);
+      slug.setAttribute('opacity', (1 - eu * 0.45).toFixed(3));
+    }
+
+  } else if (active.id === 's8') {
+    // Case Closed Payoff Closure! Crowned hero settles cleanly at center -> final plaque snaps in -> holds cleanly to 40.0s!
+    camScale = 1.04 - easeOutExpo(clamp01(lt / 2.5)) * 0.04;
+    document.getElementById('s8-aura').setAttribute('transform', `rotate(${lt * 18}, 270, 435)`);
+    document.getElementById('s8-slug').setAttribute('transform', `translate(270, ${435 + Math.sin(t * 2.5) * 6})`);
+    const pu = easeOutBack(clamp01((lt - 0.8) / 0.5));
+    const pl = document.getElementById('s8-plaque');
+    pl.setAttribute('opacity', clamp01((lt - 0.7) / 0.25).toFixed(3));
+    pl.setAttribute('transform', `translate(270, 625) scale(${(0.78 + 0.22 * pu).toFixed(3)})`);
+  }
+
+  camEl.style.transform = `translate(${camX.toFixed(1)}px, ${camY.toFixed(1)}px) scale(${camScale.toFixed(4)})`;
+};
+
+window.__seek(0);
+</script>
+</body>
+</html>

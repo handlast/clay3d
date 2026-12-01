@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; background: #0d1520; width: 100%; height: 100%; }
+  #sub {
+    position: fixed; left: 50%; bottom: 6%; transform: translateX(-50%);
+    font-family: serif; font-size: 32px; font-weight: 700; letter-spacing: 2px;
+    color: #f4f6fa; text-shadow: 0 2px 14px rgba(0,0,0,0.9);
+    padding: 6px 28px; border-radius: 8px;
+    background: linear-gradient(90deg, rgba(10,16,26,0), rgba(10,16,26,0.62) 16%, rgba(10,16,26,0.62) 84%, rgba(10,16,26,0));
+    white-space: nowrap; pointer-events: none;
+  }
+  #hud {
+    position: fixed; top: 5%; left: 4%; font-family: sans-serif; font-weight: 700;
+    color: #dbe8f6; font-size: 18px; letter-spacing: 1px; opacity: 0.85; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="hud">超级士兵 No.05 · <span id="date">1944年3月</span></div>
+<div id="sub">1944年3月，芬兰滑雪兵遭苏军包围</div>
+<script src="dist/engine.bundle.js"></script>
+<script>
+window.buildAimoFilm('epic_silhouette');
+</script>
+</body>
+</html>

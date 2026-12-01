@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: 'NotoSC';
+    src: local('Noto Sans CJK SC'), local('WenQuanYi Zen Hei'), local('PingFang SC'), sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1280px; height: 720px; overflow: hidden;
+    background: #09101a;
+    font-family: 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', 'Microsoft YaHei', sans-serif;
+  }
+  #stage {
+    position: relative; width: 1280px; height: 720px; overflow: hidden;
+    background: radial-gradient(ellipse at 62% 38%, #16283c 0%, #0d1826 52%, #070d16 100%);
+  }
+  #cam {
+    position: absolute; inset: 0; transform-origin: 50% 50%;
+    will-change: transform;
+  }
+  svg#scene {
+    position: absolute; inset: 0; width: 1280px; height: 720px; display: block;
+  }
+  /* Subtle cinema vignette (NO overexposed bloom!) */
+  #vignette {
+    position: absolute; inset: 0; pointer-events: none; z-index: 8;
+    background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 56%, rgba(4,8,14,0.68) 100%);
+  }
+  /* Beat-synced shutter transition veil */
+  #cut-veil {
+    position: absolute; inset: 0; background: #050910; opacity: 0; pointer-events: none; z-index: 15;
+  }
+  /* @回车以后 Top-Left Two-Line Editorial Typography */
+  #title-block {
+    position: absolute; top: 58px; left: 68px; z-index: 12; pointer-events: none;
+    max-width: 780px;
+  }
+  #t-line1 {
+    font-size: 31px; font-weight: 800; color: #f2f5f8; letter-spacing: 1px;
+    text-shadow: 0 3px 12px rgba(0,0,0,0.85);
+    margin-bottom: 8px;
+  }
+  #t-line2 {
+    font-size: 54px; font-weight: 900; letter-spacing: 2px; line-height: 1.12;
+    background: linear-gradient(180deg, #fce088 0%, #f0b23a 55%, #d67e1c 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.88));
+  }
+  /* @回车以后 Top-Right Subtle Metadata Stamp */
+  #meta-stamp {
+    position: absolute; top: 36px; right: 48px; z-index: 12; pointer-events: none;
+    text-align: right; color: rgba(210, 224, 238, 0.72);
+    font-size: 15px; font-weight: 600; letter-spacing: 1px; line-height: 1.5;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.9);
+  }
+  /* Continuous Depth Gauge Anchor on Far Left Edge (vibe-2d-storyboard-director continuity anchor!) */
+  #depth-anchor {
+    position: absolute; bottom: 34px; left: 68px; z-index: 12; pointer-events: none;
+    display: flex; align-items: center; gap: 12px;
+    color: rgba(180, 214, 240, 0.85); font-size: 16px; font-weight: 700; letter-spacing: 1.5px;
+  }
+  #depth-bar {
+    width: 120px; height: 4px; background: rgba(180, 214, 240, 0.22); border-radius: 2px; overflow: hidden;
+  }
+  #depth-fill {
+    height: 100%; width: 45%; background: #56c8e8; border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="cam">
+    <svg id="scene" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Volumetric 2D Searchlight Cone Gradient (@回车以后 style) -->
+        <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#d8f0ff" stop-opacity="0.42"/>
+          <stop offset="55%" stop-color="#88c8ec" stop-opacity="0.16"/>
+          <stop offset="100%" stop-color="#4890c0" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="warmCone" x1="0.5" y1="0" x2="0.5" y2="1">
+          <stop offset="0%" stop-color="#ffe4a8" stop-opacity="0.34"/>
+          <stop offset="100%" stop-color="#e09838" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="bioGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#7ef2ff" stop-opacity="0.65"/>
+          <stop offset="55%" stop-color="#2ea8d8" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#145078" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="slugHood" cx="45%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#60b8dc" stop-opacity="0.62"/>
+          <stop offset="65%" stop-color="#28587a" stop-opacity="0.72"/>
+          <stop offset="100%" stop-color="#142c44" stop-opacity="0.88"/>
+        </radialGradient>
+        <linearGradient id="seabedGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1c2a3a"/>
+          <stop offset="100%" stop-color="#0b121c"/>
+        </linearGradient>
+        <clipPath id="clipLeft">
+          <polygon points="0,0 675,0 595,720 0,720"/>
+        </clipPath>
+        <clipPath id="clipRight">
+          <polygon points="685,0 1280,0 1280,720 605,720"/>
+        </clipPath>
+      </defs>
+
+      <!-- Subtle Underwater Depth Grid & Particles (Background Layer) -->
+      <g id="bg-layer">
+        <g id="marine-snow" opacity="0.55"></g>
+      </g>
+
+      <!-- ==================== SHOT 1 (0.00-7.50s): ROV Searchlight Discovers Mystery Mollusc ==================== -->
+      <g id="s1">
+        <!-- Far sea ridges -->
+        <path d="M0 590 Q240 530 480 575 T960 545 T1280 580 L1280 720 L0 720 Z" fill="#0d1724" opacity="0.85"/>
+        <!-- ROV Doc Ricketts silhouette with crisp white rim stroke (@回车以后 look!) -->
+        <g id="s1-rov" transform="translate(260, 290)">
+          <!-- Tether cable to surface -->
+          <path d="M-20 -35 Q-60 -170 -30 -320" fill="none" stroke="rgba(180,210,235,0.45)" stroke-width="2.5" stroke-dasharray="6,4"/>
+          <!-- Volumetric Searchlight Cone -->
+          <polygon id="s1-beam" points="72,14 780,-125 780,255 72,34" fill="url(#beamGrad)"/>
+          <!-- ROV Frame -->
+          <rect x="-62" y="-34" width="124" height="58" rx="8" fill="#243446" stroke="#c8ddf0" stroke-width="2"/>
+          <rect x="-52" y="-44" width="104" height="14" rx="4" fill="#d89b38" stroke="#f5d488" stroke-width="1.5"/>
+          <circle cx="48" cy="18" r="10" fill="#e8f6ff" stroke="#ffffff" stroke-width="2"/>
+          <rect x="-46" y="24" width="92" height="10" rx="3" fill="#18222e" stroke="#9eb8d0" stroke-width="1.5"/>
+          <!-- Thruster bubbles -->
+          <circle cx="-74" cy="4" r="5" fill="none" stroke="#9cd6f0" stroke-width="1.5" opacity="0.7"/>
+          <circle cx="-90" cy="-6" r="3.5" fill="none" stroke="#9cd6f0" stroke-width="1.2" opacity="0.5"/>
+        </g>
+        <!-- Mystery Mollusc Hero Swimming in Beam -->
+        <g id="s1-slug" transform="translate(860, 390)">
+          <ellipse id="s1-glow" cx="0" cy="0" rx="145" ry="95" fill="url(#bioGlow)" opacity="0.65"/>
+          <!-- Paddle tail with finger-like projections -->
+          <g id="s1-tail">
+            <path d="M40 0 Q105 -32 148 -18 Q128 -4 152 4 Q124 14 146 28 Q98 34 40 12 Z"
+                  fill="#224a68" stroke="#c8ecff" stroke-width="2"/>
+          </g>
+          <!-- Transparent body + glowing orange-pink internal organs -->
+          <ellipse cx="0" cy="4" rx="58" ry="26" fill="rgba(56,118,158,0.68)" stroke="#d8f2ff" stroke-width="2"/>
+          <ellipse cx="-6" cy="4" rx="22" ry="12" fill="#d86848" opacity="0.88"/>
+          <ellipse cx="14" cy="6" rx="14" ry="8" fill="#e8a448" opacity="0.82"/>
+          <!-- Cavernous Gelatinous Hood -->
+          <path id="s1-hood" d="M-38 -18 C-98 -68 -138 -36 -138 6 C-138 48 -96 74 -36 28 Z"
+                fill="url(#slugHood)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <!-- Concentric sonar/discovery rings (@回车以后 1000118708.jpg!) -->
+          <circle id="s1-ring1" cx="0" cy="0" r="85" fill="none" stroke="#f0a848" stroke-width="2.5" opacity="0"/>
+          <circle id="s1-ring2" cx="0" cy="0" r="135" fill="none" stroke="#f0a848" stroke-width="1.5" opacity="0"/>
+        </g>
+      </g>
+
+      <!-- ==================== SHOT 2 (7.50-15.00s): Diagonal Split-Screen (@回车以后 1000118716.jpg!) ==================== -->
+      <g id="s2" visibility="hidden">
+        <!-- LEFT HALF: Normal Shallow Sea Slug Crawling on Seabed -->
+        <g clip-path="url(#clipLeft)">
+          <rect x="0" y="0" width="700" height="720" fill="#18222e"/>
+          <polygon points="180,0 440,0 520,720 100,720" fill="url(#warmCone)" opacity="0.6"/>
+          <!-- Rocky coral seafloor -->
+          <path d="M0 545 Q150 525 320 550 T660 540 L660 720 L0 720 Z" fill="#2c2422" stroke="#6c584e" stroke-width="2"/>
+          <path d="M120 542 Q110 475 135 462 Q152 480 145 542 Z" fill="#7c3e3a" stroke="#d0887c" stroke-width="1.5"/>
+          <path d="M475 545 Q460 485 490 472 Q508 492 500 545 Z" fill="#6e4c36" stroke="#c8a078" stroke-width="1.5"/>
+          <!-- Ordinary crawling nudibranch stuck to seafloor -->
+          <g id="s2-normal-slug" transform="translate(290, 528)">
+            <path d="M-65 15 Q-55 -18 0 -16 Q58 -14 72 15 Z" fill="#d87838" stroke="#f6e0c0" stroke-width="2"/>
+            <line x1="-42" y1="-10" x2="-52" y2="-32" stroke="#f6e0c0" stroke-width="3" stroke-linecap="round"/>
+            <line x1="-28" y1="-12" x2="-32" y2="-34" stroke="#f6e0c0" stroke-width="3" stroke-linecap="round"/>
+            <!-- Label tag -->
+            <text x="0" y="58" text-anchor="middle" fill="#c8d4e0" font-size="22" font-weight="800">普通海蛞蝓：紧贴海底爬行</text>
+          </g>
+        </g>
+
+        <!-- RIGHT HALF: Bathydevius Swimming Freely in 4000m Open Midnight Water -->
+        <g clip-path="url(#clipRight)">
+          <rect x="580" y="0" width="700" height="720" fill="#091524"/>
+          <!-- Depth scale lines rushing downward -->
+          <g id="s2-depth-lines" stroke="rgba(110,190,235,0.22)" stroke-width="1.5"></g>
+          <g id="s2-abyss-slug" transform="translate(950, 395)">
+            <ellipse cx="0" cy="0" rx="140" ry="85" fill="url(#bioGlow)" opacity="0.6"/>
+            <path d="M42 0 Q105 -30 144 -16 Q124 -4 148 4 Q122 14 142 26 Q98 32 42 12 Z" fill="#225072" stroke="#c8ecff" stroke-width="2"/>
+            <ellipse cx="0" cy="4" rx="56" ry="24" fill="rgba(56,122,166,0.72)" stroke="#d8f2ff" stroke-width="2"/>
+            <ellipse cx="-6" cy="4" rx="20" ry="11" fill="#d86848"/>
+            <path d="M-36 -16 C-92 -64 -132 -32 -132 6 C-132 44 -90 70 -34 26 Z" fill="url(#slugHood)" stroke="#e4f6ff" stroke-width="2.2"/>
+          </g>
+          <text x="955" y="586" text-anchor="middle" fill="#7ee4ff" font-size="22" font-weight="800">新物种：悬浮于 1000–4000 米深水区</text>
+        </g>
+
+        <!-- Glowing Diagonal Split Divider Line (@回车以后 1000118716.jpg!) -->
+        <line id="s2-seam" x1="680" y1="0" x2="600" y2="720" stroke="#f0a642" stroke-width="4.5"/>
+      </g>
+
+      <!-- ==================== SHOT 3 (15.00-22.50s): Venus-Flytrap Hood Ambush on Mysid Shrimp! ==================== -->
+      <g id="s3" visibility="hidden">
+        <!-- Spotlight cone from top -->
+        <polygon points="480,0 820,0 1020,720 260,720" fill="url(#beamGrad)" opacity="0.55"/>
+        <!-- Hero Bathydevius with Articulated Upper & Lower Hood Jaws! -->
+        <g id="s3-slug" transform="translate(760, 410)">
+          <ellipse cx="-40" cy="0" rx="185" ry="125" fill="url(#bioGlow)" opacity="0.55"/>
+          <!-- Undulating tail -->
+          <g id="s3-tail">
+            <path d="M68 0 Q145 -44 198 -24 Q170 -6 202 6 Q168 18 194 38 Q138 46 68 16 Z" fill="#204a68" stroke="#c8ecff" stroke-width="2.2"/>
+          </g>
+          <!-- Body + internal organs -->
+          <ellipse cx="10" cy="4" rx="76" ry="34" fill="rgba(54,116,158,0.72)" stroke="#d8f2ff" stroke-width="2.2"/>
+          <ellipse cx="0" cy="4" rx="28" ry="15" fill="#dc6a48"/>
+          <ellipse cx="26" cy="8" rx="18" ry="10" fill="#eba848"/>
+          <!-- Upper Hood Flap (pivots down to snap shut!) -->
+          <g id="s3-hood-top" transform="translate(-54, -14)">
+            <path d="M0 0 C-78 -98 -175 -78 -190 -8 C-140 -14 -72 -8 0 12 Z" fill="url(#slugHood)" stroke="#eaf8ff" stroke-width="2.4"/>
+          </g>
+          <!-- Lower Hood Flap (pivots up to snap shut!) -->
+          <g id="s3-hood-bot" transform="translate(-54, 18)">
+            <path d="M0 0 C-78 98 -175 78 -190 8 C-140 14 -72 8 0 -12 Z" fill="url(#slugHood)" stroke="#eaf8ff" stroke-width="2.4"/>
+          </g>
+          <!-- Snap shockwave ring -->
+          <circle id="s3-snap-ring" cx="-140" cy="4" r="20" fill="none" stroke="#7ef2ff" stroke-width="3.5" opacity="0"/>
+        </g>
+
+        <!-- Mysid Shrimp Prey swimming right into the 9cm gelatinous trap! -->
+        <g id="s3-shrimp" transform="translate(260, 412)">
+          <path d="M-28 -4 Q0 -14 26 -2 Q10 10 -24 6 Z" fill="#f07854" stroke="#ffe4cc" stroke-width="1.8"/>
+          <path d="M-28 -2 L-46 -12 M-28 2 L-44 10" stroke="#ffe4cc" stroke-width="2"/>
+          <path d="M24 -4 Q48 -18 62 -10 M24 0 Q50 10 64 4" fill="none" stroke="#ffe4cc" stroke-width="1.6"/>
+          <circle cx="18" cy="-4" r="3" fill="#111"/>
+        </g>
+        <!-- Crisp callout line showing 9 cm hood diameter -->
+        <g id="s3-dim" opacity="0">
+          <line x1="510" y1="265" x2="510" y2="555" stroke="#f0b648" stroke-width="2" stroke-dasharray="6,5"/>
+          <text x="492" y="415" text-anchor="end" fill="#fce088" font-size="24" font-weight="900">9 cm 胶质巨罩</text>
+        </g>
+      </g>
+
+      <!-- ==================== SHOT 4 (22.50-30.00s): 24-Year Taxonomy Vortex (@回车以后 1000118717.jpg!) ==================== -->
+      <g id="s4" visibility="hidden">
+        <!-- Radial subtle vortex arcs -->
+        <circle cx="770" cy="410" r="175" fill="none" stroke="rgba(130,188,230,0.16)" stroke-width="2" stroke-dasharray="10,12"/>
+        <circle cx="770" cy="410" r="275" fill="none" stroke="rgba(130,188,230,0.12)" stroke-width="2" stroke-dasharray="14,16"/>
+        <!-- Orbiting Rejected Taxonomy Cards with Red Crosses (@回车以后 1000118717.jpg!) -->
+        <g id="s4-vortex" transform="translate(770, 410)"></g>
+        <!-- Center Hero Slug Silhouette -->
+        <g id="s4-hero" transform="translate(770, 410) scale(0.92)">
+          <ellipse cx="0" cy="0" rx="125" ry="80" fill="url(#bioGlow)" opacity="0.62"/>
+          <path d="M40 0 Q100 -28 138 -16 Q120 -4 142 4 Q118 14 136 26 Q92 32 40 12 Z" fill="#224e70" stroke="#d8f4ff" stroke-width="2.2"/>
+          <ellipse cx="0" cy="4" rx="54" ry="24" fill="rgba(56,120,162,0.78)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <ellipse cx="-6" cy="4" rx="20" ry="10" fill="#d86848"/>
+          <path d="M-34 -16 C-88 -62 -128 -30 -128 6 C-128 42 -86 68 -32 24 Z" fill="url(#slugHood)" stroke="#eaf8ff" stroke-width="2.4"/>
+        </g>
+        <!-- Final Golden New-Family Stamp ("新科 Bathydeviidae · 2024") -->
+        <g id="s4-stamp" transform="translate(770, 585)" opacity="0">
+          <rect x="-195" y="-34" width="390" height="68" rx="8" fill="rgba(12,22,34,0.92)" stroke="#f0b23a" stroke-width="3"/>
+          <text x="0" y="9" text-anchor="middle" fill="#fce088" font-size="28" font-weight="900">独立新科 · Bathydeviidae</text>
+        </g>
+      </g>
+
+      <!-- ==================== SHOT 5 (30.00-37.50s): Bioluminescent Detachable Tail-Finger Decoy Escape! ==================== -->
+      <g id="s5" visibility="hidden">
+        <!-- Deep-sea Predator Fish lunging from left -->
+        <g id="s5-predator" transform="translate(220, 400)">
+          <path d="M-140 -10 Q-40 -72 95 -28 L125 -8 L88 18 Q-30 68 -140 12 L-195 45 L-175 0 L-195 -45 Z"
+                fill="#1d2836" stroke="#9eb8d2" stroke-width="2.2"/>
+          <!-- Sharp teeth -->
+          <polygon points="86,-16 96,-2 104,-14 114,0 120,-8 102,12 90,2" fill="#e8eef4"/>
+          <circle cx="64" cy="-16" r="7" fill="#f05848"/>
+        </g>
+        <!-- Hero Bathydevius lighting up -> detaching glowing tail finger -> dimming & escaping! -->
+        <g id="s5-slug" transform="translate(760, 400)">
+          <ellipse id="s5-bio" cx="0" cy="0" rx="170" ry="110" fill="url(#bioGlow)" opacity="0.25"/>
+          <path d="M40 0 Q100 -28 136 -16 Q118 -4 140 4 Q116 14 134 26 Q92 32 40 12 Z" fill="#204a68" stroke="#c8ecff" stroke-width="2"/>
+          <ellipse cx="0" cy="4" rx="54" ry="24" fill="rgba(56,120,162,0.72)" stroke="#d8f2ff" stroke-width="2"/>
+          <path d="M-34 -16 C-88 -62 -128 -30 -128 6 C-128 42 -86 68 -32 24 Z" fill="url(#slugHood)" stroke="#e4f6ff" stroke-width="2.2"/>
+        </g>
+        <!-- Detached Glowing Tail-Finger Decoy! -->
+        <g id="s5-decoy" transform="translate(880, 415)" opacity="0">
+          <circle cx="0" cy="0" r="46" fill="url(#bioGlow)" opacity="0.9"/>
+          <ellipse cx="0" cy="0" rx="18" ry="8" fill="#88f4ff" stroke="#ffffff" stroke-width="2"/>
+          <circle id="s5-decoy-ring" cx="0" cy="0" r="24" fill="none" stroke="#7ef2ff" stroke-width="2.5"/>
+        </g>
+      </g>
+
+      <!-- ==================== SHOT 6 (37.50-45.00s): Descending to Muddy Seafloor to Spawn (Closure Rhyme) ==================== -->
+      <g id="s6" visibility="hidden">
+        <!-- Soft top volumetric light cone -->
+        <polygon points="460,0 820,0 1060,720 220,720" fill="url(#beamGrad)" opacity="0.48"/>
+        <!-- Muddy Abyssal Seafloor -->
+        <path d="M0 548 Q320 520 640 545 T1280 535 L1280 720 L0 720 Z" fill="url(#seabedGrad)" stroke="#4c6882" stroke-width="2"/>
+        <!-- Glowing Egg Ribbon deposited on seabed -->
+        <g id="s6-eggs" opacity="0">
+          <path d="M560 558 Q610 532 660 558 T760 558" fill="none" stroke="#fce088" stroke-width="8" stroke-linecap="round" stroke-dasharray="2,14"/>
+        </g>
+        <!-- Hero descending & attaching muscular foot to muddy seafloor -->
+        <g id="s6-slug" transform="translate(640, 320)">
+          <ellipse cx="0" cy="0" rx="145" ry="90" fill="url(#bioGlow)" opacity="0.55"/>
+          <path d="M40 0 Q100 -28 138 -16 Q120 -4 142 4 Q118 14 136 26 Q92 32 40 12 Z" fill="#224e70" stroke="#c8ecff" stroke-width="2"/>
+          <ellipse cx="0" cy="4" rx="54" ry="24" fill="rgba(56,120,162,0.72)" stroke="#d8f2ff" stroke-width="2"/>
+          <ellipse cx="-6" cy="4" rx="20" ry="10" fill="#d86848"/>
+          <path d="M-34 -16 C-88 -62 -128 -30 -128 6 C-128 42 -86 68 -32 24 Z" fill="url(#slugHood)" stroke="#e4f6ff" stroke-width="2.2"/>
+          <!-- Muscular snail-like foot gripping seafloor -->
+          <rect x="-32" y="24" width="64" height="10" rx="5" fill="#d8b898" stroke="#f6e8d8" stroke-width="1.5"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div id="vignette"></div>
+  <div id="cut-veil"></div>
+
+  <!-- @回车以后 Editorial Two-Line Headline -->
+  <div id="title-block">
+    <div id="t-line1">2024年，深海1660米惊现</div>
+    <div id="t-line2">会发光的“捕蝇草海蛞蝓”！</div>
+  </div>
+  <div id="meta-stamp">
+    <div id="m-line1">2024年11月 · 蒙特雷湾</div>
+    <div id="m-line2">— 东太平洋午夜区新物种</div>
+  </div>
+  <!-- Persistent Depth Anchor -->
+  <div id="depth-anchor">
+    <span id="depth-txt">DEPTH 1,660 M</span>
+    <div id="depth-bar"><div id="depth-fill"></div></div>
+  </div>
+</div>
+
+<script>
+// Emil Skills Motion Curves (Snappy Expo Out, Subtle Spring Overshoot, Smooth InOut)
+const clamp01 = v => Math.max(0, Math.min(1, v));
+const easeOutExpo = t => t >= 1 ? 1 : 1 - Math.pow(2, -10 * clamp01(t));
+const easeOutBack = t => { const x = clamp01(t) - 1; const c1 = 1.45, c3 = c1 + 1; return 1 + c3 * x * x * x + c1 * x * x; };
+const easeInOutCubic = t => { t = clamp01(t); return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2; };
+
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs = {}) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  return n;
+}
+
+// Populate Marine Snow particles
+const snowG = document.getElementById('marine-snow');
+const snowData = [];
+for (let i = 0; i < 42; i++) {
+  const x = (i * 197) % 1280;
+  const y = (i * 113) % 720;
+  const r = 1.2 + (i % 3) * 0.9;
+  const c = el('circle', { cx: x, cy: y, r, fill: '#b8dcf4', opacity: (0.22 + (i % 4) * 0.12).toFixed(2) });
+  snowG.appendChild(c);
+  snowData.push({ el: c, x, y, sp: 18 + (i % 5) * 9 });
+}
+
+// Populate S2 depth lines
+const dLines = document.getElementById('s2-depth-lines');
+for (let i = 0; i < 10; i++) {
+  dLines.appendChild(el('line', { x1: 620, y1: i * 80, x2: 1280, y2: i * 80 }));
+}
+
+// Populate S4 Orbiting Rejected Taxonomy Cards (@回车以后 1000118717.jpg!)
+const vortexG = document.getElementById('s4-vortex');
+const labels = ['水母 ?', '鱿鱼 ?', '蜗牛 ?', '梳水母 ?', '翼足螺 ?', '海天使 ?', '海鞘 ?', '章鱼 ?', '海参 ?', '水母 ?', '蜗牛 ?', '鱿鱼 ?'];
+const cards = [];
+for (let i = 0; i < 12; i++) {
+  const g = el('g');
+  g.appendChild(el('rect', { x: -34, y: -44, width: 68, height: 88, rx: 5, fill: '#ece8dc', stroke: '#3a4654', 'stroke-width': 2 }));
+  g.appendChild(el('line', { x1: -20, y1: -22, x2: 20, y2: -22, stroke: '#6c7a88', 'stroke-width': 3 }));
+  g.appendChild(el('line', { x1: -20, y1: -10, x2: 14, y2: -10, stroke: '#8a96a4', 'stroke-width': 2.5 }));
+  const txt = el('text', { x: 0, y: 12, 'text-anchor': 'middle', fill: '#222c38', 'font-size': 15, 'font-weight': 900 });
+  txt.textContent = labels[i];
+  g.appendChild(txt);
+  // Crisp Red Rejected Stamp Cross!
+  g.appendChild(el('circle', { cx: 0, cy: 16, r: 16, fill: 'none', stroke: '#d8322c', 'stroke-width': 2.5 }));
+  g.appendChild(el('line', { x1: -11, y1: 5, x2: 11, y2: 27, stroke: '#d8322c', 'stroke-width': 3 }));
+  g.appendChild(el('line', { x1: 11, y1: 5, x2: -11, y2: 27, stroke: '#d8322c', 'stroke-width': 3 }));
+  vortexG.appendChild(g);
+  cards.push({ g, ang: (i / 12) * Math.PI * 2, rad: (i % 2 === 0 ? 195 : 275) });
+}
+
+// 6 Shots × 4 Bars @ 128.0 BPM (each shot = 7.50s, total = 45.00s!)
+const SHOTS = [
+  { id: 's1', t0: 0.0,  t1: 7.5,  l1: '2024年，深海1660米惊现',   l2: '会发光的“捕蝇草海蛞蝓”！', m1: '2024年11月 · 蒙特雷湾', m2: '— 东太平洋午夜区新物种', depth: 'DEPTH 1,660 M', fill: 42 },
+  { id: 's2', t0: 7.5,  t1: 15.0, l1: '同类都在海底爬，它却',     l2: '住进4000米无底深水！',     m1: '分布深度 1013–4009 米',  m2: '— 首个深海游动海蛞蝓',   depth: 'DEPTH 3,200 M', fill: 78 },
+  { id: 's3', t0: 15.0, t1: 22.5, l1: '张开9厘米透明巨罩，',      l2: '像捕蝇草一口吞虾！',       m1: '捕食机制 · 胶质头罩',    m2: '— 快速闭合喷射后退',     depth: 'DEPTH 2,400 M', fill: 60 },
+  { id: 's4', t0: 22.5, t1: 30.0, l1: '困惑科学家整整24年，',     l2: '查基因直接单开一科！',     m1: '2000–2024 · 150+次目击', m2: '— Bathydeviidae 新科',   depth: 'MBARI LAB',     fill: 50 },
+  { id: 's5', t0: 30.0, t1: 37.5, l1: '遭遇天敌？点亮蓝光，',     l2: '断尾当诱饵金蝉脱壳！',     m1: '防御绝技 · 生物荧光',    m2: '— 脱落发光尾突引开掠食者', depth: 'DEPTH 2,850 M', fill: 70 },
+  { id: 's6', t0: 37.5, t1: 45.0, l1: '雌雄同体的深海幽灵，',     l2: '潜回泥底产卵续命！',       m1: 'Bathydevius caudactylus', m2: '— 深海生命远超想象',    depth: 'SEAFLOOR 4,000 M', fill: 98 },
+];
+
+const camEl = document.getElementById('cam');
+const l1El = document.getElementById('t-line1');
+const l2El = document.getElementById('t-line2');
+const m1El = document.getElementById('m-line1');
+const m2El = document.getElementById('m-line2');
+const depthTxt = document.getElementById('depth-txt');
+const depthFill = document.getElementById('depth-fill');
+const cutVeil = document.getElementById('cut-veil');
+
+window.__seek = function(t) {
+  // Marine snow continuous drift (zero static frames!)
+  snowData.forEach(s => {
+    const ny = (s.y - t * s.sp) % 720;
+    s.el.setAttribute('cy', ny < 0 ? ny + 720 : ny);
+  });
+
+  // Identify active shot
+  let active = SHOTS[SHOTS.length - 1];
+  for (const s of SHOTS) {
+    document.getElementById(s.id).setAttribute('visibility', (t >= s.t0 && t < s.t1) ? 'visible' : 'hidden');
+    if (t >= s.t0 && t < s.t1) active = s;
+  }
+  const lt = t - active.t0; // local time in shot (0..7.5s)
+  const u = clamp01(lt / 7.5);
+
+  // Beat-synced 0.14s dark shutter-dip on cuts
+  let veil = 0;
+  for (const s of SHOTS) {
+    if (s.t0 > 0) {
+      const d = Math.abs(t - s.t0);
+      if (d < 0.08) veil = Math.max(veil, (1 - d / 0.08) * 0.72);
+    }
+  }
+  cutVeil.style.opacity = veil.toFixed(3);
+
+  // Emil Skills Staggered Editorial Typography Entrance!
+  l1El.textContent = active.l1;
+  l2El.textContent = active.l2;
+  m1El.textContent = active.m1;
+  m2El.textContent = active.m2;
+  depthTxt.textContent = active.depth;
+  depthFill.style.width = active.fill + '%';
+
+  const e1 = easeOutExpo(lt / 0.45);
+  const e2 = easeOutExpo((lt - 0.14) / 0.50);
+  l1El.style.opacity = e1.toFixed(3);
+  l1El.style.transform = `translateY(${((1 - e1) * 14).toFixed(1)}px)`;
+  l2El.style.opacity = e2.toFixed(3);
+  l2El.style.transform = `translateY(${((1 - e2) * 20).toFixed(1)}px)`;
+
+  // Video ShotCraft Camera & Per-Shot Causal Choreography
+  let camScale = 1.0, camX = 0, camY = 0;
+
+  if (active.id === 's1') {
+    // ROV descends & sweeps volumetric searchlight onto swimming Mystery Mollusc!
+    camScale = 1.0 + u * 0.06; camX = -u * 18;
+    const rovY = 230 + easeOutExpo(lt / 2.2) * 75 + Math.sin(t * 2.2) * 6;
+    const beamSweep = -12 + easeOutExpo(lt / 2.6) * 14;
+    document.getElementById('s1-rov').setAttribute('transform', `translate(${250 + u * 35}, ${rovY})`);
+    document.getElementById('s1-beam').setAttribute('transform', `rotate(${beamSweep}, 72, 24)`);
+    const slugX = 950 - u * 110;
+    const slugY = 405 + Math.sin(t * 3.2) * 16;
+    document.getElementById('s1-slug').setAttribute('transform', `translate(${slugX}, ${slugY}) rotate(${Math.sin(t * 3.2) * 5})`);
+    document.getElementById('s1-tail').setAttribute('transform', `rotate(${Math.sin(t * 5.2) * 14}, 40, 6)`);
+    // Discovery sonar rings pulse at lt = 2.4s!
+    const ru = clamp01((lt - 2.2) / 1.8);
+    const r1 = document.getElementById('s1-ring1'), r2 = document.getElementById('s1-ring2');
+    r1.setAttribute('r', 70 + easeOutExpo(ru) * 95);
+    r1.setAttribute('opacity', (ru > 0 ? Math.sin(ru * Math.PI) * 0.9 : 0).toFixed(3));
+    r2.setAttribute('r', 100 + easeOutExpo(ru) * 135);
+    r2.setAttribute('opacity', (ru > 0 ? Math.sin(ru * Math.PI) * 0.55 : 0).toFixed(3));
+
+  } else if (active.id === 's2') {
+    // Diagonal Split-Screen: Left crawls slowly on seabed; Right glides dynamically in open abyss with rushing depth lines!
+    camScale = 1.0 + u * 0.05;
+    document.getElementById('s2-normal-slug').setAttribute('transform', `translate(${245 + u * 85}, 528)`);
+    document.getElementById('s2-depth-lines').setAttribute('transform', `translate(0, ${(t * 95) % 80})`);
+    const ay = 420 + Math.sin(t * 3.4) * 32 - u * 35;
+    document.getElementById('s2-abyss-slug').setAttribute('transform', `translate(${965 - u * 30}, ${ay}) rotate(${Math.cos(t * 3.4) * 8})`);
+
+  } else if (active.id === 's3') {
+    // Venus-Flytrap Hood Ambush: Shrimp swims in (0..3.0s) -> SNAP SHUT with spring recoil (3.0s) -> Slug jets backward!
+    const snapT = lt - 3.0;
+    const shrimpEl = document.getElementById('s3-shrimp');
+    const topEl = document.getElementById('s3-hood-top');
+    const botEl = document.getElementById('s3-hood-bot');
+    const dimEl = document.getElementById('s3-dim');
+    const ringEl = document.getElementById('s3-snap-ring');
+
+    if (snapT < 0) {
+      // Approach: hood opens wide invitingly, shrimp darts right into the 9cm trap!
+      const au = lt / 3.0;
+      camScale = 1.0 + au * 0.04;
+      const sx = 240 + easeInOutCubic(au) * 365;
+      const sy = 414 + Math.sin(lt * 8) * 10;
+      shrimpEl.setAttribute('transform', `translate(${sx}, ${sy})`);
+      shrimpEl.setAttribute('opacity', '1');
+      topEl.setAttribute('transform', `translate(-54, -14) rotate(${18 * easeOutExpo(au)})`);
+      botEl.setAttribute('transform', `translate(-54, 18) rotate(${-18 * easeOutExpo(au)})`);
+      document.getElementById('s3-slug').setAttribute('transform', `translate(760, ${410 + Math.sin(t * 2.8) * 8})`);
+      dimEl.setAttribute('opacity', clamp01((lt - 0.5) / 0.5).toFixed(3));
+      ringEl.setAttribute('opacity', '0');
+    } else {
+      // SNAP! Hood slams shut with Emil spring overshoot + camera micro-shake + jet-propulsion backward!
+      const su = clamp01(snapT / 0.35);
+      const jet = easeOutExpo(clamp01((snapT - 0.12) / 1.8));
+      const shake = snapT < 0.28 ? Math.sin(snapT * 75) * 6 * (1 - snapT / 0.28) : 0;
+      camScale = 1.04 + easeOutExpo(su) * 0.035;
+      camX = shake; camY = shake * 0.5;
+      const slugX = 760 + jet * 145;
+      document.getElementById('s3-slug').setAttribute('transform', `translate(${slugX}, 410)`);
+      // Hood jaws slam shut cleanly!
+      const closeAng = -26 * easeOutBack(su);
+      topEl.setAttribute('transform', `translate(-54, -14) rotate(${18 + closeAng * 1.45})`);
+      botEl.setAttribute('transform', `translate(-54, 18) rotate(${-18 - closeAng * 1.45})`);
+      // Shrimp trapped inside hood moving with slug!
+      shrimpEl.setAttribute('transform', `translate(${slugX - 135 + Math.sin(t * 28) * 6}, ${412 + Math.cos(t * 24) * 5}) scale(0.85)`);
+      shrimpEl.setAttribute('opacity', '0.78');
+      dimEl.setAttribute('opacity', '0');
+      const ru = clamp01(snapT / 0.85);
+      ringEl.setAttribute('r', 24 + easeOutExpo(ru) * 145);
+      ringEl.setAttribute('opacity', (Math.sin(ru * Math.PI) * 0.9).toFixed(3));
+    }
+    document.getElementById('s3-tail').setAttribute('transform', `rotate(${Math.sin(t * 6.5) * 14}, 68, 6)`);
+
+  } else if (active.id === 's4') {
+    // 24-Year Taxonomy Vortex (@回车以后 1000118717.jpg!): Cards swirl around hero, then collapse into Golden New-Family Stamp!
+    camScale = 1.0 + u * 0.05;
+    const collapse = easeInOutCubic(clamp01((lt - 4.4) / 1.2));
+    cards.forEach((c, i) => {
+      const a = c.ang + lt * 0.72 + collapse * 1.4;
+      const r = c.rad * (1 - collapse * 0.88) + Math.sin(lt * 2.5 + i) * 10;
+      const cx = Math.cos(a) * r;
+      const cy = Math.sin(a) * r * 0.78;
+      const rot = (a * 180 / Math.PI) + 90;
+      const sc = (1 - collapse * 0.75) * easeOutExpo(clamp01((lt - i * 0.06) / 0.45));
+      c.g.setAttribute('transform', `translate(${cx.toFixed(1)}, ${cy.toFixed(1)}) rotate(${rot.toFixed(1)}) scale(${sc.toFixed(3)})`);
+      c.g.setAttribute('opacity', (1 - collapse).toFixed(3));
+    });
+    const stU = easeOutBack(clamp01((lt - 4.9) / 0.55));
+    const stEl = document.getElementById('s4-stamp');
+    stEl.setAttribute('opacity', clamp01((lt - 4.85) / 0.25).toFixed(3));
+    stEl.setAttribute('transform', `translate(770, 595) scale(${(0.75 + 0.25 * stU).toFixed(3)})`);
+
+  } else if (active.id === 's5') {
+    // Predator lunges -> Slug flashes bioluminescence -> detaches glowing tail finger decoy -> Predator chases decoy while slug escapes dark!
+    camScale = 1.0 + u * 0.04;
+    const detachT = lt - 2.6;
+    const predEl = document.getElementById('s5-predator');
+    const slugEl = document.getElementById('s5-slug');
+    const bioEl = document.getElementById('s5-bio');
+    const decEl = document.getElementById('s5-decoy');
+    const dRing = document.getElementById('s5-decoy-ring');
+
+    if (detachT < 0) {
+      const au = lt / 2.6;
+      predEl.setAttribute('transform', `translate(${160 + easeInOutCubic(au) * 340}, ${400 + Math.sin(lt * 6) * 8})`);
+      slugEl.setAttribute('transform', `translate(${790 - au * 20}, 400)`);
+      slugEl.setAttribute('opacity', '1');
+      // Bioluminescence flashes brightly right before detaching!
+      const flash = clamp01((lt - 1.5) / 0.8);
+      bioEl.setAttribute('opacity', (0.2 + flash * 0.75).toFixed(3));
+      decEl.setAttribute('opacity', '0');
+    } else {
+      const eu = clamp01(detachT / 4.2);
+      // Glowing decoy drifts downward-left, predator bites/chases the glowing decoy!
+      const decX = 870 - easeOutExpo(eu) * 140;
+      const decY = 415 + easeOutExpo(eu) * 95;
+      decEl.setAttribute('opacity', '1');
+      decEl.setAttribute('transform', `translate(${decX}, ${decY}) rotate(${detachT * 45})`);
+      dRing.setAttribute('r', 22 + ((detachT * 48) % 52));
+      dRing.setAttribute('opacity', (1 - ((detachT * 48) % 52) / 52).toFixed(2));
+      // Predator dives straight toward the glowing decoy!
+      predEl.setAttribute('transform', `translate(${500 + easeOutExpo(eu) * 175}, ${400 + easeOutExpo(eu) * 105}) rotate(${easeOutExpo(eu) * 18})`);
+      // Hero dims bioluminescence & slips quietly upward-right into darkness!
+      bioEl.setAttribute('opacity', (0.9 * (1 - clamp01(detachT / 0.6))).toFixed(3));
+      slugEl.setAttribute('transform', `translate(${770 + easeInOutCubic(eu) * 290}, ${400 - easeInOutCubic(eu) * 185}) rotate(-22)`);
+      slugEl.setAttribute('opacity', (1 - eu * 0.52).toFixed(3));
+    }
+
+  } else if (active.id === 's6') {
+    // Descending gently onto muddy abyssal seafloor & spawning glowing egg ribbon!
+    camScale = 1.06 - u * 0.06; // slow poetic pull-back
+    const landU = easeInOutCubic(clamp01(lt / 3.4));
+    const sy = 280 + landU * 238;
+    const sx = 640 + Math.sin(lt * 1.8) * (1 - landU) * 28;
+    document.getElementById('s6-slug').setAttribute('transform', `translate(${sx}, ${sy})`);
+    const eggU = clamp01((lt - 3.4) / 2.2);
+    document.getElementById('s6-eggs').setAttribute('opacity', eggU.toFixed(3));
+  }
+
+  camEl.style.transform = `translate(${camX.toFixed(1)}px, ${camY.toFixed(1)}px) scale(${camScale.toFixed(4)})`;
+};
+
+window.__seek(0);
+</script>
+</body>
+</html>
