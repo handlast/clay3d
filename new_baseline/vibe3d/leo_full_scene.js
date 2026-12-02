@@ -235,37 +235,59 @@ window.buildLeoFull = function (presetName) {
     });
   }
 
-  // ==================== STAGE 0 (x=-50): S01 D-DAY JUNO BEACH — CAPTURING GERMAN HALFTRACK & SECRET CODES! ====================
+  // ==================== STAGE 0 (x=-50): S01 EPIC D-DAY WIDE ORBIT -> EXPLOSIVE HALFTRACK RAID & ENIGMA CAPTURE! ====================
   const st0 = new THREE.Group(); st0.position.set(-50, 0, 0); scene.add(st0);
-  const sand = new THREE.Mesh(new THREE.PlaneGeometry(70, 80), new THREE.MeshStandardMaterial({ color: 0xa69472, map: groundTex, roughness: 0.92 }));
+  const sand = new THREE.Mesh(new THREE.PlaneGeometry(110, 110), new THREE.MeshStandardMaterial({ color: 0xa69472, map: groundTex, roughness: 0.92 }));
   sand.rotation.x = -Math.PI / 2; sand.receiveShadow = true; st0.add(sand);
-  // Distant English Channel ocean + landing craft + smoke columns!
-  const sea = new THREE.Mesh(new THREE.PlaneGeometry(90, 40), new THREE.MeshStandardMaterial({ color: 0x2a4e6c, roughness: 0.6 }));
-  sea.rotation.x = -Math.PI / 2; sea.position.set(0, 0.03, -24); st0.add(sea);
-  const s0Smoke1 = makeSmokeColumn(6); s0Smoke1.position.set(-6, 0, -14); st0.add(s0Smoke1);
-  const s0Smoke2 = makeSmokeColumn(6); s0Smoke2.position.set(7, 0, -18); st0.add(s0Smoke2);
-  // Foreground Czech Hedgehog anti-tank obstacles!
+  // English Channel + 4 Higgins Landing Crafts + 3 War Smoke Columns + Concrete Beach Bunkers!
+  const sea = new THREE.Mesh(new THREE.PlaneGeometry(130, 55), new THREE.MeshStandardMaterial({ color: 0x284e6e, roughness: 0.55 }));
+  sea.rotation.x = -Math.PI / 2; sea.position.set(0, 0.03, -30); st0.add(sea);
+  [[-12, -18], [-4, -22], [6, -20], [14, -24]].forEach(([lx, lz]) => {
+    const boat = new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.1, 5.2), new THREE.MeshStandardMaterial({ color: 0x5c646c }));
+    boat.position.set(lx, 0.55, lz); st0.add(boat);
+  });
+  [[-9, -12], [8, -15], [-2, -20]].forEach(([sx, sz]) => { const sm = makeSmokeColumn(7); sm.position.set(sx, 0, sz); st0.add(sm); });
+  // Concrete German beach bunker firing tracers!
+  const bunker = new THREE.Mesh(new THREE.BoxGeometry(6.5, 2.8, 4.2), new THREE.MeshStandardMaterial({ color: 0x6c6e68, roughness: 0.92 }));
+  bunker.position.set(-9.5, 1.4, 6.5); bunker.rotation.y = 0.45; st0.add(bunker);
   const steelMat = new THREE.MeshStandardMaterial({ color: 0x383e44, roughness: 0.8 });
-  [[-2.8, 3.5], [2.9, 2.8], [-3.8, -4.5], [4.2, -5.0]].forEach(([hx, hz]) => {
+  [[-3.6, 3.8], [3.8, 3.2], [-5.2, -5.5], [5.4, -6.0], [-8.2, -2.0], [8.5, 1.5], [0.5, -10.5]].forEach(([hx, hz]) => {
     const hh = new THREE.Group(); hh.position.set(hx, 0.65, hz);
     for (let a = 0; a < 3; a++) {
-      const bar = new THREE.Mesh(new THREE.BoxGeometry(0.14, 1.7, 0.14), steelMat);
+      const bar = new THREE.Mesh(new THREE.BoxGeometry(0.14, 1.75, 0.14), steelMat);
       bar.rotation.set(a === 0 ? 0.7 : -0.7, a * 1.1, a === 1 ? 0.7 : -0.7); hh.add(bar);
     }
     st0.add(hh);
   });
-  // German Hanomag Halftrack Armored Vehicle!
-  const halftrack = new THREE.Group(); halftrack.position.set(0.4, 0, -2.5); halftrack.rotation.y = -0.35; st0.add(halftrack);
-  const htBody = new THREE.Mesh(new THREE.BoxGeometry(2.1, 1.25, 4.2), new THREE.MeshStandardMaterial({ color: 0x4c524a, roughness: 0.82 }));
+  // Detailed German Hanomag Halftrack + Blown-Off Rear Hatch Door + Crewman + Flying Blast Debris!
+  const halftrack = new THREE.Group(); halftrack.position.set(0.4, 0, -2.2); halftrack.rotation.y = -0.35; st0.add(halftrack);
+  const htBody = new THREE.Mesh(new THREE.BoxGeometry(2.15, 1.25, 4.4), new THREE.MeshStandardMaterial({ color: 0x4c524a, roughness: 0.82 }));
   htBody.position.y = 0.95; halftrack.add(htBody);
-  [-1.1, 1.1].forEach(tx => { const trk = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.6, 2.8), new THREE.MeshStandardMaterial({ color: 0x202226 })); trk.position.set(tx, 0.35, -0.5); halftrack.add(trk); });
-  // Glowing Secret Codes Crate raised by Léo on Beat 5!
+  const htCab = new THREE.Mesh(new THREE.BoxGeometry(1.9, 0.65, 1.6), new THREE.MeshStandardMaterial({ color: 0x3c423a }));
+  htCab.position.set(0, 1.72, -1.1); halftrack.add(htCab);
+  [-1.12, 1.12].forEach(tx => { const trk = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.6, 2.9), new THREE.MeshStandardMaterial({ color: 0x202226 })); trk.position.set(tx, 0.35, -0.5); halftrack.add(trk); });
+  const htHatch = new THREE.Mesh(new THREE.BoxGeometry(1.5, 1.05, 0.14), new THREE.MeshStandardMaterial({ color: 0x3a4038 }));
+  htHatch.position.set(0.9, 1.1, -0.1); st0.add(htHatch);
+  const s0Blast = new THREE.Mesh(new THREE.DodecahedronGeometry(0.75, 0), new THREE.MeshBasicMaterial({ color: 0xe87c24, transparent: true, opacity: 0 }));
+  s0Blast.position.set(0.8, 1.4, -0.6); st0.add(s0Blast);
+  const s0Debris = [];
+  for (let i = 0; i < 12; i++) {
+    const d = new THREE.Mesh(new THREE.DodecahedronGeometry(0.16, 0), new THREE.MeshStandardMaterial({ color: i % 2 === 0 ? 0x363430 : 0xa69472 }));
+    const ang = (i / 12) * Math.PI * 2;
+    d.userData = { vx: Math.cos(ang) * (2.2 + i % 3), vy: 4.2 + (i % 4), vz: Math.sin(ang) * (2.2 + i % 3) };
+    d.visible = false; st0.add(d); s0Debris.push(d);
+  }
+  const s0Tracers = [];
+  for (let i = 0; i < 6; i++) {
+    const tr = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.07, 2.6), new THREE.MeshBasicMaterial({ color: i < 3 ? 0xe84c38 : 0xf4b638 }));
+    tr.visible = false; st0.add(tr); s0Tracers.push(tr);
+  }
   const codeBox = new THREE.Mesh(
-    new THREE.BoxGeometry(0.88, 0.52, 0.56),
-    new THREE.MeshBasicMaterial({ map: makeSignTex('#26221e', '#f0c248', 'ENIGMA', 'SECRET CODES') })
+    new THREE.BoxGeometry(0.96, 0.56, 0.60),
+    new THREE.MeshBasicMaterial({ map: makeSignTex('#24201c', '#f2c444', 'ENIGMA', 'SECRET CODES') })
   );
-  codeBox.position.set(0.4, 1.85, -2.5); st0.add(codeBox);
-  const s0Hero = makeSoldier({ isHero: true }); s0Hero.userData.eyepatch.visible = false; // Still has BOTH eyes on D-Day!
+  codeBox.position.set(0.4, 1.85, -2.2); st0.add(codeBox);
+  const s0Hero = makeSoldier({ isHero: true }); s0Hero.userData.eyepatch.visible = false;
   s0Hero.userData.armR.userData.smg.visible = true; st0.add(s0Hero);
 
   // ==================== STAGE 1 (x=0): S02 NORMANDY — PHOSPHORUS GRENADE -> EYEPATCH SNAPS ON! ====================
@@ -273,7 +295,12 @@ window.buildLeoFull = function (presetName) {
   const s1Ground = new THREE.Mesh(new THREE.PlaneGeometry(36, 36), new THREE.MeshStandardMaterial({ color: 0x526450, map: groundTex, roughness: 0.9 }));
   s1Ground.rotation.x = -Math.PI / 2; st1.add(s1Ground);
   makeBgHills(st1, -16, 0x28362e);
-  const s1Smoke = makeSmokeColumn(5); s1Smoke.position.set(-2.5, 0, -6); st1.add(s1Smoke);
+  const s1Smoke = makeSmokeColumn(6); s1Smoke.position.set(-2.5, 0, -6); st1.add(s1Smoke);
+  // Normandy hedgerow wall & 3 SS patrol soldiers in background!
+  const hedge = new THREE.Mesh(new THREE.BoxGeometry(14, 1.8, 1.4), new THREE.MeshStandardMaterial({ color: 0x30482e, roughness: 0.95 }));
+  hedge.position.set(0, 0.9, -4.5); st1.add(hedge);
+  const s1SS = [];
+  [-2.2, 0.4, 2.5].forEach(sx => { const ss = makeSoldier({ isGerman: true }); ss.position.set(sx, 0, -3.2); st1.add(ss); s1SS.push(ss); });
   const s1Hero = makeSoldier({ isHero: true }); st1.add(s1Hero);
   const s1Grenade = new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 8), new THREE.MeshStandardMaterial({ color: 0x3c4832 })); st1.add(s1Grenade);
   const s1Burst = new THREE.Mesh(new THREE.DodecahedronGeometry(0.35, 0), new THREE.MeshBasicMaterial({ color: 0xe88a32, transparent: true, opacity: 0 }));
@@ -311,10 +338,18 @@ window.buildLeoFull = function (presetName) {
   const s2bGround = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0x5c6854, map: groundTex, roughness: 0.9 }));
   s2bGround.rotation.x = -Math.PI / 2; st2b.add(s2bGround);
   makeBgHills(st2b, -18, 0x324038);
-  // Allied parade soldiers in background
-  for (let i = 0; i < 6; i++) {
+  // Stone Ceremonial Podium + Fluttering Red/Blue Flags + 10 Allied Parade Soldiers!
+  const podium = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.35, 3.2), new THREE.MeshStandardMaterial({ color: 0x8a8880, roughness: 0.88 }));
+  podium.position.set(0, 0.175, 0); st2b.add(podium);
+  [-2.6, 2.6].forEach((fx, fi) => {
+    const fp = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 4.2, 6), new THREE.MeshStandardMaterial({ color: 0x30343a }));
+    fp.position.set(fx, 2.1, -1.5); st2b.add(fp);
+    const flg = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.72, 0.05), new THREE.MeshStandardMaterial({ color: fi === 0 ? 0xb82e2a : 0x244c8a }));
+    flg.position.set(fx + 0.62, 3.7, -1.5); st2b.add(flg);
+  });
+  for (let i = 0; i < 10; i++) {
     const ps = makeSoldier({ isHero: false, hasPack: false });
-    ps.position.set(-3.5 + i * 1.4, 0, -4.5); st2b.add(ps);
+    ps.position.set(-4.5 + (i % 5) * 2.2, 0, -4.5 - Math.floor(i / 5) * 1.8); st2b.add(ps);
   }
   // Montgomery in beret holding golden DCM medal box!
   const monty = makeSoldier({ isBeret: true, hasPack: false });
@@ -487,20 +522,56 @@ window.buildLeoFull = function (presetName) {
     scene.background.copy(scene.fog.color);
 
     if (idx === 0) {
-      // S01: D-Day Juno Beach — Sprints to Hanomag Halftrack, Beat 5 grabs ENIGMA Secret Codes box!
+      // S01: EPIC D-DAY WIDE AERIAL ORBIT SWOOPING DOWN -> BEAT 5 EXPLOSIVE HATCH BREACH & ENIGMA GRAB!
       const runU = easeInOutCubic(clamp01(lt / 1.875));
-      s0Hero.position.set(-1.2 + runU * 1.4, runU > 0.85 ? (runU - 0.85) * 3.0 : 0, 4.2 - runU * 5.2);
+      s0Hero.position.set(-1.4 + runU * 1.7, runU > 0.82 ? (runU - 0.82) * 3.5 : 0, 4.6 - runU * 5.6);
       s0Hero.rotation.y = Math.PI - 0.25;
-      const ph = lt * 12;
-      s0Hero.userData.legL.rotation.x = lt < 1.875 ? Math.sin(ph) * 0.55 : 0;
-      s0Hero.userData.legR.rotation.x = lt < 1.875 ? -Math.sin(ph) * 0.55 : 0;
-      const grabU = easeOutBack(clamp01((lt - 1.875) / 0.45));
-      s0Hero.userData.armR.rotation.x = lt < 1.875 ? -1.52 : -2.2 * grabU;
-      codeBox.position.set(0.4, 1.85 + grabU * 1.05, -2.5 + grabU * 0.5);
-      codeBox.rotation.y = grabU * 0.35;
-      camera.fov = 52 - grabU * 5; camera.updateProjectionMatrix();
-      camera.position.set(-50 + 1.8 - u * 1.2, 2.5, 6.2 - u * 2.2);
-      camera.lookAt(-50 + 0.3, 1.4, -2.5);
+      const ph = lt * 13;
+      s0Hero.userData.legL.rotation.x = lt < 1.875 ? Math.sin(ph) * 0.6 : 0;
+      s0Hero.userData.legR.rotation.x = lt < 1.875 ? -Math.sin(ph) * 0.6 : 0;
+      // Beach battle crossfire tracers zipping continuously!
+      s0Tracers.forEach((tr, k) => {
+        const sub = (lt * 3.8 + k * 0.2) % 1.0; tr.visible = sub < 0.7;
+        tr.position.set(-8.5 + sub * 16.0, 1.6 + (k % 3) * 0.5 - sub * 0.8, 5.5 - k * 2.4 - sub * 8.0);
+      });
+      // BEAT 5 (1.875s): EXPLOSIVE HATCH BREACH + FLYING HATCH DOOR + 12 DEBRIS CHUNKS + ENIGMA GRAB!
+      const bT = lt - 1.875;
+      const grabU = easeOutBack(clamp01(bT / 0.45));
+      let shake = 0;
+      if (bT < 0) {
+        htHatch.position.set(0.9, 1.05, -0.1); htHatch.rotation.set(0, -0.35, 0);
+        s0Blast.material.opacity = 0; s0Debris.forEach(d => { d.visible = false; });
+        s0Hero.userData.armR.rotation.x = -1.52;
+        s0Hero.userData.armR.userData.flash.material.opacity = (lt % 0.35 < 0.14) ? 0.92 : 0;
+        codeBox.position.set(0.4, 1.72, -2.2);
+      } else {
+        const bu = clamp01(bT / 0.55);
+        s0Blast.material.opacity = (1 - bu) * 0.92;
+        s0Blast.scale.setScalar(0.4 + easeOutExpo(bu) * 1.45);
+        if (bT < 0.30) shake = Math.sin(bT * 95) * 0.22 * (1 - bT / 0.30);
+        // Blown-off rear hatch door helicoptering through the air!
+        const hu = clamp01(bT / 1.2);
+        htHatch.position.set(0.9 + hu * 3.6, Math.max(0.15, 1.05 + 4.8 * hu - 4.6 * hu * hu), -0.1 + hu * 2.8);
+        htHatch.rotation.set(hu * 11, hu * 7, hu * 5);
+        s0Debris.forEach((d, k) => {
+          const dy = 0.8 + d.userData.vy * bT - 5.2 * bT * bT;
+          d.visible = dy > 0.08;
+          if (d.visible) { d.position.set(0.8 + d.userData.vx * bT, dy, -0.6 + d.userData.vz * bT); d.rotation.set(bT * 9 + k, bT * 6, 0); }
+        });
+        s0Hero.userData.armR.userData.flash.material.opacity = 0;
+        s0Hero.userData.armR.rotation.x = -2.4 * grabU;
+        s0Hero.userData.armL.rotation.x = -2.1 * grabU;
+        codeBox.position.set(0.4, 1.72 + grabU * 0.42, -2.1 + grabU * 0.65);
+        codeBox.rotation.y = grabU * 0.45;
+      }
+      // SWEEPING 105-DEGREE WIDE AERIAL ORBIT -> TIGHT LOW-ANGLE CLOSE-UP ON BEAT 5!
+      const swoop = easeInOutCubic(clamp01(lt / 2.2));
+      const ang = -1.15 + swoop * 1.45; // sweeps dramatically around Juno Beach!
+      const rad = 18.5 * (1 - swoop) + 6.2 * swoop;
+      const camY = 11.2 * (1 - swoop) + 2.35 * swoop;
+      camera.fov = 58 - swoop * 10; camera.updateProjectionMatrix();
+      camera.position.set(-50 + 0.4 + Math.sin(ang) * rad + shake, camY + shake * 0.5, -2.2 + Math.cos(ang) * rad);
+      camera.lookAt(-50 + 0.4, 1.55 + (1 - swoop) * 0.6, -2.2);
 
     } else if (idx === 1) {
       // S02: Normandy Phosphorus Grenade -> Beat 5 Eyepatch SNAPS On!
@@ -530,8 +601,10 @@ window.buildLeoFull = function (presetName) {
         const r9 = easeOutBack(clamp01((lt - 3.75) / 0.38));
         armR.userData.smg.visible = lt >= 3.75; armR.rotation.x = -1.52 * r9;
       }
+      const orbA = -0.35 + easeInOutCubic(u) * 0.72;
+      const orbR = 3.15 - easeOutExpo(clamp01((lt - 1.875) / 0.5)) * 0.55;
       camera.fov = fov; camera.updateProjectionMatrix();
-      camera.position.set(0.55 + shakeX, 1.55, 2.95 - u * 0.25);
+      camera.position.set(Math.sin(orbA) * orbR + shakeX, 1.58, Math.cos(orbA) * orbR);
       camera.lookAt(0, 1.48, 0);
 
     } else if (idx === 2) {
@@ -563,27 +636,31 @@ window.buildLeoFull = function (presetName) {
       camera.lookAt(50, 1.05, sprintZ - 7.5);
 
     } else if (idx === 3) {
-      // S04: Refusing Montgomery's DCM Medal on Beat 5 -> Turns & Walks Away!
+      // S04: Ceremonial Podium Over-the-Shoulder Orbit -> Beat 5 Léo Shoves Medal Box Back & Strides Toward Lens!
+      monty.position.set(-0.95, 0.35, 0);
       const offerU = easeOutExpo(clamp01(lt / 1.5));
       monty.userData.armR.rotation.x = -1.35 * offerU;
+      let camShake = 0;
       if (lt < 1.875) {
-        medalBox.position.set(-0.22 + offerU * 0.15, 1.18, 0);
-        s2bHero.position.set(0.85, 0, 0); s2bHero.rotation.y = -Math.PI / 2;
+        medalBox.position.set(-0.22 + offerU * 0.18, 1.53, 0);
+        s2bHero.position.set(0.85, 0.35, 0); s2bHero.rotation.y = -Math.PI / 2;
         s2bHero.userData.armL.rotation.x = 0; s2bHero.userData.armR.rotation.x = 0;
       } else {
-        // Beat 5 SNAP: Hero waves off medal box & turns walking briskly away to +X!
-        const pushU = easeOutBack(clamp01((lt - 1.875) / 0.35));
-        const walkU = easeInOutCubic(clamp01((lt - 2.35) / 3.0));
-        medalBox.position.set(-0.07 - pushU * 0.35, 1.18, 0);
-        s2bHero.userData.armR.rotation.x = lt < 2.35 ? -1.45 * pushU : Math.sin(lt * 10) * 0.45;
-        s2bHero.rotation.y = -Math.PI / 2 + easeOutExpo(clamp01((lt - 2.25) / 0.35)) * Math.PI; // turns cleanly to +X!
-        s2bHero.position.set(0.85 + walkU * 2.8, 0, 0);
-        s2bHero.userData.legL.rotation.x = walkU > 0 ? Math.sin(lt * 10) * 0.5 : 0;
-        s2bHero.userData.legR.rotation.x = walkU > 0 ? -Math.sin(lt * 10) * 0.5 : 0;
+        const pushU = easeOutBack(clamp01((lt - 1.875) / 0.30));
+        const walkU = easeInOutCubic(clamp01((lt - 2.30) / 3.0));
+        if (lt < 2.15) camShake = Math.sin(lt * 85) * 0.10;
+        medalBox.position.set(-0.04 - pushU * 0.48, 1.53, 0);
+        s2bHero.userData.armR.rotation.x = lt < 2.30 ? -1.52 * pushU : Math.sin(lt * 11) * 0.45;
+        // Turns dramatically toward camera (+Z/+X) showing eyepatch as he walks off podium!
+        s2bHero.rotation.y = -Math.PI / 2 + easeOutExpo(clamp01((lt - 2.22) / 0.35)) * (Math.PI * 0.72);
+        s2bHero.position.set(0.85 + walkU * 1.4, 0.35 * (1 - clamp01(walkU * 2.5)), walkU * 2.4);
+        s2bHero.userData.legL.rotation.x = walkU > 0 ? Math.sin(lt * 11) * 0.55 : 0;
+        s2bHero.userData.legR.rotation.x = walkU > 0 ? -Math.sin(lt * 11) * 0.55 : 0;
       }
-      camera.fov = 46; camera.updateProjectionMatrix();
-      camera.position.set(78 + 0.1, 1.75, 4.8 - u * 0.5);
-      camera.lookAt(78 + 0.1, 1.25, 0);
+      const cA = -0.32 + easeInOutCubic(u) * 0.68;
+      camera.fov = 46 - (lt >= 1.875 && lt < 2.3 ? 4 : 0); camera.updateProjectionMatrix();
+      camera.position.set(78 + Math.sin(cA) * 4.8 + camShake, 2.05, Math.cos(cA) * 4.8);
+      camera.lookAt(78 + 0.15, 1.55, 0);
 
     } else if (idx === 4) {
       // S05: Armored Carrier Hits Mine on Beat 5 -> Leo Gets Back Up on Beat 9!
