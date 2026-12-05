@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+.local/
+工具与模板/douyin-open-cli/bin/
