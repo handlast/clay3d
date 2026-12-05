@@ -1,0 +1,1850 @@
+{
+  "ok": true,
+  "data": {
+    "err_no": 0,
+    "err_msg": "success",
+    "log_id": "202612051410528502CC03D7EDE6125D52",
+    "data": {
+      "Cursor": 1793005539000,
+      "HasMore": true,
+      "ItemIds": [
+        7706085916243547109,
+        7706074359693364907,
+        7705755178729058789,
+        7705683333238336249,
+        7705432780280771770,
+        7705331962071910309,
+        7705305131122614201,
+        7705007996032698810,
+        7704977811455332091,
+        7704871400146904677,
+        7704584813748187249,
+        7704572778560874233,
+        7704336123729101946,
+        7704299094676588965,
+        7704255779251533395,
+        7703786606676169701,
+        7703786366920482747,
+        7703595438163685302,
+        7703474747724202963,
+        7703211773054803877,
+        7703084875029618617,
+        7702863368441303995,
+        7702863185653016570,
+        7702862973970524793,
+        7701552646259468133,
+        7701536407702103653,
+        7701307322609821419,
+        7701294204602217913,
+        7700969864223478714,
+        7700900151091814117
+      ],
+      "AwemeList": [
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7706085916243547109,
+              "CreateTime": 1794212945,
+              "GroupId": 7706085916243547109,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "企鹅便便，正在让南极的雪变绿、融得更快？ 科学家在西南极半岛 9 个海岸点铲了 111 份雪。雪里住着雪藻，有绿的也有红的。绿雪里的磷酸盐，是红雪的约 10 倍、干净雪的约 70 倍。\n磷从哪来？企鹅吃磷虾，粪便把海里的磷带上岸、撒到雪上，等于给雪藻施肥。磷越多的地方，雪藻长得越密、颜色越深。\n白雪本来像镜子，把阳光反射回去；绿藻能让雪的反光最多少四成，雪吸热更多、融得更快。研究者说，现有的融雪预测还没把这件事算进去。 \n参考：\nRyan EL, Khan AL. 2026. Phosphate enrichment from wildlife inputs shapes the distribution and pigmentation of green and red snow algae along the West Antarctic Peninsula. Journal of Geophysical Research: Biogeosciences 131: e2026JG009918. doi:10.1029/2026JG009918（2026-10-07 发表）\nCU Boulder Today，2026-11-06 \n#Vibe知识大赏 #企鹅 #南极 #南极考察 #冷知识",
+              "Caption": "科学家在西南极半岛 9 个海岸点铲了 111 份雪。雪里住着雪藻，有绿的也有红的。绿雪里的磷酸盐，是红雪的约 10 倍、干净雪的约 70 倍。\n磷从哪来？企鹅吃磷虾，粪便把海里的磷带上岸、撒到雪上，等于给雪藻施肥。磷越多的地方，雪藻长得越密、颜色越深。\n白雪本来像镜子，把阳光反射回去；绿藻能让雪的反光最多少四成，雪吸热更多、融得更快。研究者说，现有的融雪预测还没把这件事算进去。\n\n参考：\nRyan EL, Khan AL. 2026. Phosphate enrichment from wildlife inputs shapes the distribution and pigmentation of green and red snow algae along the West Antarctic Peninsula. Journal of Geophysical Research: Biogeosciences 131: e2026JG009918. doi:10.1029/2026JG009918（2026-10-07 发表）\nCU Boulder Today，2026-11-06\n\n#Vibe知识大赏 #企鹅 #南极 #南极考察 #冷知识",
+              "ItemTitle": "企鹅便便，正在让南极的雪变绿、融得更快？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7706085916243547109/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/owzEQFDCFtAP8hx0D9GuABNAifxEInAfwqYghE",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/owzEQFDCFtAP8hx0D9GuABNAifxEInAfwqYghE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/owzEQFDCFtAP8hx0D9GuABNAifxEInAfwqYghE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/owzEQFDCFtAP8hx0D9GuABNAifxEInAfwqYghE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 1,
+              "DiggCountI64": 30,
+              "ShareCountI64": 0,
+              "CollectCount": 14
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7706074359693364907,
+              "CreateTime": 1794210254,
+              "GroupId": 7706074359693364907,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "火流星为什么先亮、过几分钟才“轰” 11月6日傍晚6点半左右，北京、河北、山西、河南等多地都看到了同一颗火流星。北京天文馆专家推算，它可能是一块直径约1米的太空石头。\n它以每秒十几公里的速度扎进大气层，前方空气来不及让开，被压成激波，温度高达几千摄氏度。发光的位置离地30到100公里，飞机一般才飞10公里。\n光几乎一瞬间就到了，声音1分钟只能走约20公里，所以大火球的音爆一般要在火流星出现1.5到4分钟后才能听到。那抹绿光可能和镁、镍等元素有关；没烧完的碎块落到地上就是陨石。 \n参考：\n央视新闻《华北多地拍到火流星划过夜空》（2026-11-08）；北京日报（2026-11-07）；北京天文馆李昕\nAmerican Meteor Society, Fireball FAQ \n#Vibe知识大赏 #火流星 #华北火流星 #陨石 #天文",
+              "Caption": "11月6日傍晚6点半左右，北京、河北、山西、河南等多地都看到了同一颗火流星。北京天文馆专家推算，它可能是一块直径约1米的太空石头。\n它以每秒十几公里的速度扎进大气层，前方空气来不及让开，被压成激波，温度高达几千摄氏度。发光的位置离地30到100公里，飞机一般才飞10公里。\n光几乎一瞬间就到了，声音1分钟只能走约20公里，所以大火球的音爆一般要在火流星出现1.5到4分钟后才能听到。那抹绿光可能和镁、镍等元素有关；没烧完的碎块落到地上就是陨石。\n\n参考：\n央视新闻《华北多地拍到火流星划过夜空》（2026-11-08）；北京日报（2026-11-07）；北京天文馆李昕\nAmerican Meteor Society, Fireball FAQ\n\n#Vibe知识大赏 #火流星 #华北火流星 #陨石 #天文",
+              "ItemTitle": "火流星为什么先亮、过几分钟才“轰”"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7706074359693364907/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/o4HIBAn4ILA7s4AgQ7MGOXSXvfeAODVidJGeFc",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4HIBAn4ILA7s4AgQ7MGOXSXvfeAODVidJGeFc~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4HIBAn4ILA7s4AgQ7MGOXSXvfeAODVidJGeFc~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4HIBAn4ILA7s4AgQ7MGOXSXvfeAODVidJGeFc~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 37,
+              "ShareCountI64": 0,
+              "CollectCount": 15
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7705755178729058789,
+              "CreateTime": 1794135938,
+              "GroupId": 7705755178729058789,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "乌鸦做比人快一倍？S16选手看了都沉默 德国图宾根大学让两只小嘴乌鸦 Iggy 和 Lemmy 盯着一屏乱飘的白点，判断这些点主要往哪边飘，啄对了就有面包虫吃。\n它们平均约 0.235 秒就开始作答。以往研究里，猴子要 0.41–0.6 秒，人要 0.45–0.82 秒。就算只有 3% 的点往同一个方向走，它们也比瞎猜准。\n科学家记录了 248 个神经元，其中 58 个能提前预判乌鸦会选哪边，点出现约 70 毫秒就有信号。鸟没有人那种六层皮层，做决定的“算法”却很像。为什么这么快还没有定论，可能和脑子小、线路短有关。 \n参考：\nSchmidbauer P, Nieder A. 2026. Ultrarapid decision-making in an avian brain. Science 394(6822):445–449. doi:10.1126/science.aed6459（2026-10-22 发表）\nZME Science，2026-11-06；Ars Technica，2026-10-23 \n#Vibe知识大赏 #乌鸦 #反应速度 #S16 #动物冷知识",
+              "Caption": "德国图宾根大学让两只小嘴乌鸦 Iggy 和 Lemmy 盯着一屏乱飘的白点，判断这些点主要往哪边飘，啄对了就有面包虫吃。\n它们平均约 0.235 秒就开始作答。以往研究里，猴子要 0.41–0.6 秒，人要 0.45–0.82 秒。就算只有 3% 的点往同一个方向走，它们也比瞎猜准。\n科学家记录了 248 个神经元，其中 58 个能提前预判乌鸦会选哪边，点出现约 70 毫秒就有信号。鸟没有人那种六层皮层，做决定的“算法”却很像。为什么这么快还没有定论，可能和脑子小、线路短有关。\n\n参考：\nSchmidbauer P, Nieder A. 2026. Ultrarapid decision-making in an avian brain. Science 394(6822):445–449. doi:10.1126/science.aed6459（2026-10-22 发表）\nZME Science，2026-11-06；Ars Technica，2026-10-23\n\n#Vibe知识大赏 #乌鸦 #反应速度 #S16 #动物冷知识",
+              "ItemTitle": "乌鸦做比人快一倍？S16选手看了都沉默"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7705755178729058789/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oQf4wAawFoBFhEIqn8FfEBwwOVvgdlED9KDiAa",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQf4wAawFoBFhEIqn8FfEBwwOVvgdlED9KDiAa~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQf4wAawFoBFhEIqn8FfEBwwOVvgdlED9KDiAa~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQf4wAawFoBFhEIqn8FfEBwwOVvgdlED9KDiAa~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 1,
+              "DiggCountI64": 25,
+              "ShareCountI64": 0,
+              "CollectCount": 14
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7705683333238336249,
+              "CreateTime": 1794119211,
+              "GroupId": 7705683333238336249,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "这棵小草能让水往高处流？ 地钱是一种贴着湿地面长的小植物，它的精子只能在水里游，可雌株却把卵细胞举在一把“小伞”顶上。 \n中科院植物所徐波团队发现，伞柄和伞头的外表面能把水往上送：几种微小结构排得刚刚好，水顺着柄爬上去，精子就顺着水游到卵那里。管这些结构发育的，是一个叫 MpLAS 的蛋白。 \n为什么要举这么高？孢子从高处撒得更远。比较亲缘植物后，团队认为高柄先出现，运水结构是后来才有的。 \n**参考**\nQi X, Du J, Zhang X, Wang Y, Wang H, Zhang T, Shi Y, Xu B. 2026. Directional water transport system resolves fertilization–dispersal conflicts in Marchantia. *Nature Plants*. doi:10.1038/s41477-026-02450-1（2026-10-29 在线发表）\nEarth.com，2026-11-07 \n**标签**\n#Vibe知识大赏 #地钱 #植物冷知识 #反常识  #科普",
+              "Caption": "地钱是一种贴着湿地面长的小植物，它的精子只能在水里游，可雌株却把卵细胞举在一把“小伞”顶上。\n\n中科院植物所徐波团队发现，伞柄和伞头的外表面能把水往上送：几种微小结构排得刚刚好，水顺着柄爬上去，精子就顺着水游到卵那里。管这些结构发育的，是一个叫 MpLAS 的蛋白。\n\n为什么要举这么高？孢子从高处撒得更远。比较亲缘植物后，团队认为高柄先出现，运水结构是后来才有的。\n\n**参考**\nQi X, Du J, Zhang X, Wang Y, Wang H, Zhang T, Shi Y, Xu B. 2026. Directional water transport system resolves fertilization–dispersal conflicts in Marchantia. *Nature Plants*. doi:10.1038/s41477-026-02450-1（2026-10-29 在线发表）\nEarth.com，2026-11-07\n\n**标签**\n#Vibe知识大赏 #地钱 #植物冷知识 #反常识  #科普",
+              "ItemTitle": "这棵小草能让水往高处流？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7705683333238336249/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oInEoIFzwAVqE2zR9FffBqDBot8PvEACiqEKAw",
+                "UrlList": [
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oInEoIFzwAVqE2zR9FffBqDBot8PvEACiqEKAw~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oInEoIFzwAVqE2zR9FffBqDBot8PvEACiqEKAw~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oInEoIFzwAVqE2zR9FffBqDBot8PvEACiqEKAw~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 64,
+              "ShareCountI64": 5,
+              "CollectCount": 48
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7705432780280771770,
+              "CreateTime": 1794060874,
+              "GroupId": 7705432780280771770,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "海豹睡个觉，顺手把7种鲸“窃听”了？ 科学家给9只雌性南象海豹头上装了录音标签。它们出海觅食途中会停下来休息，不划水，像一片落叶一样慢慢往下漂，一般漂在几百米深的地方。 \n不划水就没有水流噪音，海豹于是成了天然的“窃听站”。研究团队分析了109小时的漂流录音，录到7种鲸：6种须鲸外加抹香鲸，其中最常出现的是南极蓝鲸，另外还录到了海豚。 \n南大洋风大浪高，船很难常驻，海豹就替人去听。每年1月它们回岸换毛，科学家再把标签取回来。 \n**参考**\nGros-Martial A, Torterotot M, Picard B, Michel M, Cazau D, Bazin S, Guinet C. 2026. Cetacean acoustic occurrence in the Southern Ocean from biologged southern elephant seals. *Frontiers in Marine Science* 13. doi:10.3389/fmars.2026.1832052\nDiscover Wildlife，2026-10-27#Vibe知识大赏 #海豹 #鲸鱼  #动物冷知识 #科普",
+              "Caption": "科学家给9只雌性南象海豹头上装了录音标签。它们出海觅食途中会停下来休息，不划水，像一片落叶一样慢慢往下漂，一般漂在几百米深的地方。\n\n不划水就没有水流噪音，海豹于是成了天然的“窃听站”。研究团队分析了109小时的漂流录音，录到7种鲸：6种须鲸外加抹香鲸，其中最常出现的是南极蓝鲸，另外还录到了海豚。\n\n南大洋风大浪高，船很难常驻，海豹就替人去听。每年1月它们回岸换毛，科学家再把标签取回来。\n\n**参考**\nGros-Martial A, Torterotot M, Picard B, Michel M, Cazau D, Bazin S, Guinet C. 2026. Cetacean acoustic occurrence in the Southern Ocean from biologged southern elephant seals. *Frontiers in Marine Science* 13. doi:10.3389/fmars.2026.1832052\nDiscover Wildlife，2026-10-27#Vibe知识大赏 #海豹 #鲸鱼  #动物冷知识 #科普",
+              "ItemTitle": "海豹睡个觉，顺手把7种鲸“窃听”了？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7705432780280771770/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/o0AEAk9vlfqIfB1pljDzGEdYo7M9EIFwnPyAPy",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0AEAk9vlfqIfB1pljDzGEdYo7M9EIFwnPyAPy~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0AEAk9vlfqIfB1pljDzGEdYo7M9EIFwnPyAPy~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0AEAk9vlfqIfB1pljDzGEdYo7M9EIFwnPyAPy~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 29,
+              "ShareCountI64": 0,
+              "CollectCount": 13
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7705331962071910309,
+              "CreateTime": 1794037400,
+              "GroupId": 7705331962071910309,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "两家美洲豹狭路相逢，结果翻起了肚皮？ 都说美洲豹是独来独往的猛兽，可巴西潘塔纳尔北部的科学家沿河蹲守了13年，认出459只美洲豹，记录到167次社交互动，参与的有69只。真正动手打架的只占24.5%，中立的占36.5%，友好的占38.9%：一起吃、一起睡、一起打猎、互相舔毛。 \n友好互动里近68%发生在亲戚之间，多是有亲缘关系的雄性；打架的则多半是关系不明的个体。整个种群分成13个小圈子，靠少数几只关键个体把各个圈子连起来。少了这样的“社牛”，整张关系网都会受影响。 \n老虎也有类似的例外：纪录片《Tiger Island》在尼泊尔拍到虎爸探望幼崽，还拍到母虎照顾别家的崽。不过这些是纪录片里的个例，美洲豹这边才是13年的系统记录。参考：\nBoron V, Giroux A, Bogoni JA, Sepulveda R, Santos HA, Martin AA. 2026. Kinship-driven interactions and social organization in jaguars: 13 years of direct observations in the Northern Pantanal, Brazil. *Animal Behaviour* 241: 123729. doi:10.1016/j.anbehav.2026.123729\nDiscover Wildlife，2026-11-04；Live Science，2026-10-27；PBS Nature《Tiger Island》，2026 \n#Vibe知识大赏 #老虎 #哈基米 #老吴 #科普",
+              "Caption": "都说美洲豹是独来独往的猛兽，可巴西潘塔纳尔北部的科学家沿河蹲守了13年，认出459只美洲豹，记录到167次社交互动，参与的有69只。真正动手打架的只占24.5%，中立的占36.5%，友好的占38.9%：一起吃、一起睡、一起打猎、互相舔毛。\n\n友好互动里近68%发生在亲戚之间，多是有亲缘关系的雄性；打架的则多半是关系不明的个体。整个种群分成13个小圈子，靠少数几只关键个体把各个圈子连起来。少了这样的“社牛”，整张关系网都会受影响。\n\n老虎也有类似的例外：纪录片《Tiger Island》在尼泊尔拍到虎爸探望幼崽，还拍到母虎照顾别家的崽。不过这些是纪录片里的个例，美洲豹这边才是13年的系统记录。参考：\nBoron V, Giroux A, Bogoni JA, Sepulveda R, Santos HA, Martin AA. 2026. Kinship-driven interactions and social organization in jaguars: 13 years of direct observations in the Northern Pantanal, Brazil. *Animal Behaviour* 241: 123729. doi:10.1016/j.anbehav.2026.123729\nDiscover Wildlife，2026-11-04；Live Science，2026-10-27；PBS Nature《Tiger Island》，2026\n\n#Vibe知识大赏 #老虎 #哈基米 #老吴 #科普",
+              "ItemTitle": "两家美洲豹狭路相逢，结果翻起了肚皮？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7705331962071910309/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/oIEbMDqiavZPABpHAlWpzAItuzuAEB7gA1iaH",
+                "UrlList": [
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIEbMDqiavZPABpHAlWpzAItuzuAEB7gA1iaH~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIEbMDqiavZPABpHAlWpzAItuzuAEB7gA1iaH~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIEbMDqiavZPABpHAlWpzAItuzuAEB7gA1iaH~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 116,
+              "ShareCountI64": 10,
+              "CollectCount": 64
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7705305131122614201,
+              "CreateTime": 1794031154,
+              "GroupId": 7705305131122614201,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "驯了几代的温顺狐狸，脑子里少了一类细胞 1959年起，西伯利亚的狐狸养殖场只挑最亲人的银狐配种。6代后，小狐狸会主动找人，耳朵耷拉、嘴变短、尾巴卷了起来；另一组则专挑最凶的配。 \n研究团队比较了9颗狐狸脑（温顺、凶、野生各3颗），切成薄片，用荧光标记找细胞类型，重点看下丘脑腹内侧。以前的小鼠实验里，用光点亮这里的雌激素受体α神经元，小鼠会立刻攻击同伴。 \n结果：温顺狐狸的这类神经元比凶狐狸少，少的正是和攻击状态有关的那一亚型。不过样本只有9颗脑，目前只能说相关，还没证明这就是狐狸变温顺的原因。（片中数量对比为示意图） \n**参考：**\nKlein JL, Shepeleva DV, Vladimirova AV, Kharlamova AV, Miller AD, Kukekova AV, Markenscoff-Papadimitriou E. 2026. Hypothalamic cell-type differences associated with selection for tameness in the silver fox. *Current Biology* 36(21): R1216–R1217. doi:10.1016/j.cub.2026.09.020\nCornell Chronicle，2026-11-02；Scientific American，2026-11-06 \n#Vibe知识大赏 #狐狸 #驯化 #动物冷知识  #科普",
+              "Caption": "1959年起，西伯利亚的狐狸养殖场只挑最亲人的银狐配种。6代后，小狐狸会主动找人，耳朵耷拉、嘴变短、尾巴卷了起来；另一组则专挑最凶的配。\n\n研究团队比较了9颗狐狸脑（温顺、凶、野生各3颗），切成薄片，用荧光标记找细胞类型，重点看下丘脑腹内侧。以前的小鼠实验里，用光点亮这里的雌激素受体α神经元，小鼠会立刻攻击同伴。\n\n结果：温顺狐狸的这类神经元比凶狐狸少，少的正是和攻击状态有关的那一亚型。不过样本只有9颗脑，目前只能说相关，还没证明这就是狐狸变温顺的原因。（片中数量对比为示意图）\n\n**参考：**\nKlein JL, Shepeleva DV, Vladimirova AV, Kharlamova AV, Miller AD, Kukekova AV, Markenscoff-Papadimitriou E. 2026. Hypothalamic cell-type differences associated with selection for tameness in the silver fox. *Current Biology* 36(21): R1216–R1217. doi:10.1016/j.cub.2026.09.020\nCornell Chronicle，2026-11-02；Scientific American，2026-11-06\n\n#Vibe知识大赏 #狐狸 #驯化 #动物冷知识  #科普",
+              "ItemTitle": "驯了几代的温顺狐狸，脑子里少了一类细胞"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7705305131122614201/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/o4VUQf6hZDdhXAW7VJSAWGJGs3B5gM8eDvfMQQ",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4VUQf6hZDdhXAW7VJSAWGJGs3B5gM8eDvfMQQ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4VUQf6hZDdhXAW7VJSAWGJGs3B5gM8eDvfMQQ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4VUQf6hZDdhXAW7VJSAWGJGs3B5gM8eDvfMQQ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 1,
+              "DiggCountI64": 128,
+              "ShareCountI64": 4,
+              "CollectCount": 31
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7705007996032698810,
+              "CreateTime": 1793961971,
+              "GroupId": 7705007996032698810,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "三盏灯照着，向日葵为什么偏朝最暗的那盏长 以色列特拉维夫大学的团队拿1周大、只有1到3厘米高的向日葵苗做蓝光实验：只开一盏灯时，灯越亮弯得越厉害，但亮度翻倍，弯曲却不到两倍；左右各开一盏，苗朝亮的那边弯，亮度差越大弯得越多。\n关键一步：左右两盏一样亮，侧面再加一盏亮度不到它们一半的灯。34株苗的平均生长方向几乎正对最暗那盏，单株之间差别不小。\n原因是茎表面各处的感光蛋白分别感光，信号先被“压缩”，再把各方向的信号相加：左右两盏一样强，正好抵消，只剩弱光指方向。模型还预测植物可能有最多约6度的“视错觉”，但这一点还没被观测到。 \n参考：\nKempinski A, Porat A, Rivière M, Meroz Y. 2026. Nonlinear distributed sensing of light patterns leads to perceptual distortions in plants. PNAS 123(39): e2614473123. doi:10.1073/pnas.2614473123\nZME Science，2026-11-04；特拉维夫大学新闻稿，2026-11-04 \n#Vibe知识大赏 #向日葵 #植物冷知识 #反常识 #科普",
+              "Caption": "以色列特拉维夫大学的团队拿1周大、只有1到3厘米高的向日葵苗做蓝光实验：只开一盏灯时，灯越亮弯得越厉害，但亮度翻倍，弯曲却不到两倍；左右各开一盏，苗朝亮的那边弯，亮度差越大弯得越多。\n关键一步：左右两盏一样亮，侧面再加一盏亮度不到它们一半的灯。34株苗的平均生长方向几乎正对最暗那盏，单株之间差别不小。\n原因是茎表面各处的感光蛋白分别感光，信号先被“压缩”，再把各方向的信号相加：左右两盏一样强，正好抵消，只剩弱光指方向。模型还预测植物可能有最多约6度的“视错觉”，但这一点还没被观测到。\n\n参考：\nKempinski A, Porat A, Rivière M, Meroz Y. 2026. Nonlinear distributed sensing of light patterns leads to perceptual distortions in plants. PNAS 123(39): e2614473123. doi:10.1073/pnas.2614473123\nZME Science，2026-11-04；特拉维夫大学新闻稿，2026-11-04\n\n#Vibe知识大赏 #向日葵 #植物冷知识 #反常识 #科普",
+              "ItemTitle": "三盏灯照着，向日葵为什么偏朝最暗的那盏长"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7705007996032698810/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oYcb9aOCqIeRAWE1XC7FXH9EQdDB0LAg6wfofS",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcb9aOCqIeRAWE1XC7FXH9EQdDB0LAg6wfofS~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcb9aOCqIeRAWE1XC7FXH9EQdDB0LAg6wfofS~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcb9aOCqIeRAWE1XC7FXH9EQdDB0LAg6wfofS~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 27,
+              "ShareCountI64": 0,
+              "CollectCount": 19
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704977811455332091,
+              "CreateTime": 1793954943,
+              "GroupId": 7704977811455332091,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "章鱼越狱只要三步？ 研究者用3只普通章鱼和4只玛雅章鱼做实验：先量两眼间距，用它估算章鱼身上最硬的部位，也就是包住大脑的软骨有多宽；再把章鱼放进亚克力盒，盒上的孔比这个宽度略大或略小。\n孔比两眼间距宽时，普通章鱼三步出盒：先伸出一两条腕，再穿过几条，最后用外面的腕撑住盒子，把头和剩下的腕一把拽出，前后只要几秒。孔更窄就多一步：所有腕先塞出去，最后再挤头和外套膜。\n玛雅章鱼遇到窄孔通常理都不理。研究者推测，这可能和它们住在沙地岩石区、不太需要钻窄缝有关。团队希望这套动作能启发会变形钻孔的软体机器人。 \n参考：\nXin W et al. 2026. Overcoming environmental constraints: octopus uses 3-step or 4-step strategies to squeeze through small holes. Journal of Experimental Biology. doi:10.1242/jeb.252825\nScience News，2026-11-05 \n#Vibe知识大赏 #章鱼 #动物冷知识 #越狱 #科普",
+              "Caption": "研究者用3只普通章鱼和4只玛雅章鱼做实验：先量两眼间距，用它估算章鱼身上最硬的部位，也就是包住大脑的软骨有多宽；再把章鱼放进亚克力盒，盒上的孔比这个宽度略大或略小。\n孔比两眼间距宽时，普通章鱼三步出盒：先伸出一两条腕，再穿过几条，最后用外面的腕撑住盒子，把头和剩下的腕一把拽出，前后只要几秒。孔更窄就多一步：所有腕先塞出去，最后再挤头和外套膜。\n玛雅章鱼遇到窄孔通常理都不理。研究者推测，这可能和它们住在沙地岩石区、不太需要钻窄缝有关。团队希望这套动作能启发会变形钻孔的软体机器人。\n\n参考：\nXin W et al. 2026. Overcoming environmental constraints: octopus uses 3-step or 4-step strategies to squeeze through small holes. Journal of Experimental Biology. doi:10.1242/jeb.252825\nScience News，2026-11-05\n\n#Vibe知识大赏 #章鱼 #动物冷知识 #越狱 #科普",
+              "ItemTitle": "章鱼越狱只要三步？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704977811455332091/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/o8eOktREZOE97vHqAvAI9laFgfvTZ6AeEDNCwc",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8eOktREZOE97vHqAvAI9laFgfvTZ6AeEDNCwc~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8eOktREZOE97vHqAvAI9laFgfvTZ6AeEDNCwc~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8eOktREZOE97vHqAvAI9laFgfvTZ6AeEDNCwc~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 1,
+              "DiggCountI64": 34,
+              "ShareCountI64": 2,
+              "CollectCount": 27
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704871400146904677,
+              "CreateTime": 1793930168,
+              "GroupId": 7704871400146904677,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "耳屎不是脏东西，是你耳朵里的防虫墙？ 美国佐治亚理工的团队收集了猪、羊、狗、牛、兔和人的耳屎，在杯口抹一圈，让火蚁往上爬。粗糙的耳屎蚂蚁还能用爪子勾着爬；光滑的那层，一上去就滑下来。\n原因是耳屎满是小孔，会把蚂蚁脚底“吸盘”上的水吸走，它能吸下自己两倍重的水；钻进耳道模型的蚂蚁还会浑身粘上耳屎，拼命清理几分钟都弄不干净。又滑又黏，薄薄一层最难爬，堆太厚反而能爬过去。\n耳道皮肤像传送带，8到10周把旧耳屎推出去，所以医生普遍建议别老掏。注意：这是实验室里用火蚁做的实验，“耳屎进化来防虫”仍是论文的假说。 \n参考：\nAncalle DS, He D, … Hu Y, Hu DL. 2026. Earwax as pest control. Soft Matter 22(41): 6884–6897. doi:10.1039/d6sm00737f\nDavid Hu，The Conversation，2026-10-27 \n#Vibe知识大赏 #耳屎  #蚂蚁 #科普 #掏耳朵",
+              "Caption": "美国佐治亚理工的团队收集了猪、羊、狗、牛、兔和人的耳屎，在杯口抹一圈，让火蚁往上爬。粗糙的耳屎蚂蚁还能用爪子勾着爬；光滑的那层，一上去就滑下来。\n原因是耳屎满是小孔，会把蚂蚁脚底“吸盘”上的水吸走，它能吸下自己两倍重的水；钻进耳道模型的蚂蚁还会浑身粘上耳屎，拼命清理几分钟都弄不干净。又滑又黏，薄薄一层最难爬，堆太厚反而能爬过去。\n耳道皮肤像传送带，8到10周把旧耳屎推出去，所以医生普遍建议别老掏。注意：这是实验室里用火蚁做的实验，“耳屎进化来防虫”仍是论文的假说。\n\n参考：\nAncalle DS, He D, … Hu Y, Hu DL. 2026. Earwax as pest control. Soft Matter 22(41): 6884–6897. doi:10.1039/d6sm00737f\nDavid Hu，The Conversation，2026-10-27\n\n#Vibe知识大赏 #耳屎  #蚂蚁 #科普 #掏耳朵",
+              "ItemTitle": "耳屎不是脏东西，是你耳朵里的防虫墙？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704871400146904677/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oMBX8jhPP7z0YjbE8Aiiq3taaRIzvyuABAMDM",
+                "UrlList": [
+                  "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMBX8jhPP7z0YjbE8Aiiq3taaRIzvyuABAMDM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMBX8jhPP7z0YjbE8Aiiq3taaRIzvyuABAMDM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMBX8jhPP7z0YjbE8Aiiq3taaRIzvyuABAMDM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 28,
+              "ShareCountI64": 3,
+              "CollectCount": 14
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704584813748187249,
+              "CreateTime": 1793863442,
+              "GroupId": 7704584813748187249,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "深海里戳它一下，它就闪绿光报警？ 日本南大东岛外385米深的海底洞穴口，住着一种金黄色的小触手，长在红珊瑚上。它不是珊瑚，是海葵的亲戚，一个才几毫米高。\n潜水机器人碰它一下，它就一闪一闪发绿光，峰值515纳米。这是第一次在深海洞穴里记录到生物发光，切片里也没看到共生细菌，像是它自己在发光。\n为什么要发光？论文猜可能是“防盗警报”：把更大的捕食者引来，吓退偷吃的家伙。不过这只是猜想，还没被证实。 \n参考：\nKise H, Bessho-Uehara M, Kondo KCF, Shimoji K, Ito S, Tsuchida S, Fujiwara Y, Reimer JD. 2025. Glow in the D-ARK: a new bioluminescent species of Corallizoanthus (Anthozoa: Zoantharia: Parazoanthidae) from southern Japan. Royal Society Open Science 12: 250890. doi:10.1098/rsos.250890\n琉球大学新闻稿 2026-04-06：入选 WoRMS「2025年度十大海洋新物种」 \n#Vibe知识大赏 #深海  #海洋生物 #新物种 #科普",
+              "Caption": "日本南大东岛外385米深的海底洞穴口，住着一种金黄色的小触手，长在红珊瑚上。它不是珊瑚，是海葵的亲戚，一个才几毫米高。\n潜水机器人碰它一下，它就一闪一闪发绿光，峰值515纳米。这是第一次在深海洞穴里记录到生物发光，切片里也没看到共生细菌，像是它自己在发光。\n为什么要发光？论文猜可能是“防盗警报”：把更大的捕食者引来，吓退偷吃的家伙。不过这只是猜想，还没被证实。\n\n参考：\nKise H, Bessho-Uehara M, Kondo KCF, Shimoji K, Ito S, Tsuchida S, Fujiwara Y, Reimer JD. 2025. Glow in the D-ARK: a new bioluminescent species of Corallizoanthus (Anthozoa: Zoantharia: Parazoanthidae) from southern Japan. Royal Society Open Science 12: 250890. doi:10.1098/rsos.250890\n琉球大学新闻稿 2026-04-06：入选 WoRMS「2025年度十大海洋新物种」\n\n#Vibe知识大赏 #深海  #海洋生物 #新物种 #科普",
+              "ItemTitle": "深海里戳它一下，它就闪绿光报警？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704584813748187249/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/oIDA2wl3IEPuCPUMVMaiAsBqwzi6BAuCDALAv",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIDA2wl3IEPuCPUMVMaiAsBqwzi6BAuCDALAv~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIDA2wl3IEPuCPUMVMaiAsBqwzi6BAuCDALAv~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oIDA2wl3IEPuCPUMVMaiAsBqwzi6BAuCDALAv~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 155,
+              "ShareCountI64": 17,
+              "CollectCount": 143
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704572778560874233,
+              "CreateTime": 1793860640,
+              "GroupId": 7704572778560874233,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "鳄鱼妈妈把耳朵贴在地上，是在偷听？ 博茨瓦纳奥卡万戈三角洲，研究者在尼罗鳄窝边藏了相机：鳄鱼妈妈歪着头、耳孔贴平地面，一动不动好一会儿，没多久就挖开了窝。\n研究者认为，她是在贴地听土里小鳄鱼的叫声；她身上数千个小鼓包能感知压力和振动，地下的动静也许也能感觉到（推测，尚未发表论文）。\n凶是凶了点，但当妈，不烧心。 \n参考：\nSophie Ellis, \"Researchers hid a camera by a crocodile nest. What it captured is extraordinary\", Discover Wildlife, 2026-11-04（相机：Sven Bourquin / Great Plains Foundation，Vince Shacks / Wilderness）\nSoares 2002, Nature 417: 241（一滴水的涟漪）\nLeitch & Catania 2012（感觉器官中的压力与振动受体） \n#Vibe知识大赏 #鳄鱼 #动物冷知识 #科普 #不烧心",
+              "Caption": "博茨瓦纳奥卡万戈三角洲，研究者在尼罗鳄窝边藏了相机：鳄鱼妈妈歪着头、耳孔贴平地面，一动不动好一会儿，没多久就挖开了窝。\n研究者认为，她是在贴地听土里小鳄鱼的叫声；她身上数千个小鼓包能感知压力和振动，地下的动静也许也能感觉到（推测，尚未发表论文）。\n凶是凶了点，但当妈，不烧心。\n\n参考：\nSophie Ellis, \"Researchers hid a camera by a crocodile nest. What it captured is extraordinary\", Discover Wildlife, 2026-11-04（相机：Sven Bourquin / Great Plains Foundation，Vince Shacks / Wilderness）\nSoares 2002, Nature 417: 241（一滴水的涟漪）\nLeitch & Catania 2012（感觉器官中的压力与振动受体）\n\n#Vibe知识大赏 #鳄鱼 #动物冷知识 #科普 #不烧心",
+              "ItemTitle": "鳄鱼妈妈把耳朵贴在地上，是在偷听？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704572778560874233/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/og5cfABddJvEBiej1sWwHBoAwEwsBL9IWN5hiK",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/og5cfABddJvEBiej1sWwHBoAwEwsBL9IWN5hiK~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/og5cfABddJvEBiej1sWwHBoAwEwsBL9IWN5hiK~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/og5cfABddJvEBiej1sWwHBoAwEwsBL9IWN5hiK~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 1,
+              "DiggCountI64": 26,
+              "ShareCountI64": 0,
+              "CollectCount": 19
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704336123729101946,
+              "CreateTime": 1793805539,
+              "GroupId": 7704319650020552357,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "激流冲不走它，靠的竟不是吸盘 山溪激流里，别的小鱼一条条被冲走，只有它死死贴在石头上。是吸盘吗？不是，它的大鳍上有一道道粘附纹，像防滑垫一样按住石头。\n它的头和身体压得扁扁的，水流推力变小；嘴边的颌须也是扁的，帮它贴住石头。对了，它看着像泥鳅，其实是一种山溪鲇鱼。\n最特别的是鼻孔边那根长须，一直伸过眼睛后缘，学名 nasibarbatum 就是“鼻子长胡子”。须上有感觉细胞，能感知触碰和气味，水流乱、看不清的时候，靠它探路找吃的。\n它是在印度曼尼普尔一条靠近缅甸边境的山溪里发现的。研究者说，这类小鲇鱼很少见，只藏在偏远的溪流里。 \n参考：Torisha & Shangningam (2026) Journal of Natural History 60(45–48): 2251–2263, doi:10.1080/00222933.2026.2737351 \n#新物种 #鲇鱼#动物冷知识 #科普 #Vibe知识大赏",
+              "Caption": "山溪激流里，别的小鱼一条条被冲走，只有它死死贴在石头上。是吸盘吗？不是，它的大鳍上有一道道粘附纹，像防滑垫一样按住石头。\n它的头和身体压得扁扁的，水流推力变小；嘴边的颌须也是扁的，帮它贴住石头。对了，它看着像泥鳅，其实是一种山溪鲇鱼。\n最特别的是鼻孔边那根长须，一直伸过眼睛后缘，学名 nasibarbatum 就是“鼻子长胡子”。须上有感觉细胞，能感知触碰和气味，水流乱、看不清的时候，靠它探路找吃的。\n它是在印度曼尼普尔一条靠近缅甸边境的山溪里发现的。研究者说，这类小鲇鱼很少见，只藏在偏远的溪流里。\n\n参考：Torisha & Shangningam (2026) Journal of Natural History 60(45–48): 2251–2263, doi:10.1080/00222933.2026.2737351\n\n#新物种 #鲇鱼#动物冷知识 #科普 #Vibe知识大赏",
+              "ItemTitle": "激流冲不走它，靠的竟不是吸盘"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704336123729101946/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oMaPaZrO7EtIZMiuGxPimrNJr3CBvAxWBAMTJ",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaPaZrO7EtIZMiuGxPimrNJr3CBvAxWBAMTJ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaPaZrO7EtIZMiuGxPimrNJr3CBvAxWBAMTJ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaPaZrO7EtIZMiuGxPimrNJr3CBvAxWBAMTJ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 5,
+              "DiggCountI64": 50,
+              "ShareCountI64": 2,
+              "CollectCount": 44
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704299094676588965,
+              "CreateTime": 1793796917,
+              "GroupId": 7704299094676588965,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "西藏死亡漏斗，竟是一只苍蝇幼虫 全世界只有这一类苍蝇，幼虫会挖漏斗陷阱，和蚁狮不是亲戚，却想出了同一招。\n1978年，西藏亚东就挖到过这种幼虫，可成虫一直没人见过；2025年科考队终于抓到成虫，确认是新物种，取名仓央嘉措印穴虻。\n成虫约19毫米，幼虫最长28毫米；成虫嘴很短，可能一辈子不进食。全世界已知的现生蛆狮，因此从66种变成67种。 \n参考：Shan & Wang (2026) ZooKeys 1276: 249–262, doi:10.3897/zookeys.1276.184675 \n#蛆狮 #新物种 #西藏 #昆虫 #科普",
+              "Caption": "全世界只有这一类苍蝇，幼虫会挖漏斗陷阱，和蚁狮不是亲戚，却想出了同一招。\n1978年，西藏亚东就挖到过这种幼虫，可成虫一直没人见过；2025年科考队终于抓到成虫，确认是新物种，取名仓央嘉措印穴虻。\n成虫约19毫米，幼虫最长28毫米；成虫嘴很短，可能一辈子不进食。全世界已知的现生蛆狮，因此从66种变成67种。\n\n参考：Shan & Wang (2026) ZooKeys 1276: 249–262, doi:10.3897/zookeys.1276.184675\n\n#蛆狮 #新物种 #西藏 #昆虫 #科普",
+              "ItemTitle": "西藏死亡漏斗，竟是一只苍蝇幼虫"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704299094676588965/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/osWsMQrZExKKri1BoMQPtA8ixDau2UIrTzvAA",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/osWsMQrZExKKri1BoMQPtA8ixDau2UIrTzvAA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/osWsMQrZExKKri1BoMQPtA8ixDau2UIrTzvAA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/osWsMQrZExKKri1BoMQPtA8ixDau2UIrTzvAA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 6,
+              "DiggCountI64": 186,
+              "ShareCountI64": 15,
+              "CollectCount": 175
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7704255779251533395,
+              "CreateTime": 1793786832,
+              "GroupId": 7704255779251533395,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "蝙蝠追来，这只蛾子只要尾巴一刮 蝙蝠靠回声定位抓虫，可有些天蛾会反击：雄蛾用尾端抱握器上一片橄榄球形的大鳞片去刮身体别处，放出一串超声波，搅乱蝙蝠的声呐。\n刮法一共三种：刮另一排鳞片、刮腹部边缘的硬刺、刮腹下的微小凸起（这次首次发现）。后两种声音更连续，更能干扰声呐。\n研究测了143种天蛾，77种会发超声；这招至少独立演化了4次，最多7次，大约发生在500万到3000万年前。改到白天活动的天蛾，反而把这套装备弄丢了。 \n参考：Masonick et al. (2026) Proceedings of the Royal Society B, doi:10.1098/rspb.2026.2303；Science News 2026-11-04 报道 \n #超声波 #演化 #动物冷知识 #科普 #Vibe知识大赏",
+              "Caption": "蝙蝠靠回声定位抓虫，可有些天蛾会反击：雄蛾用尾端抱握器上一片橄榄球形的大鳞片去刮身体别处，放出一串超声波，搅乱蝙蝠的声呐。\n刮法一共三种：刮另一排鳞片、刮腹部边缘的硬刺、刮腹下的微小凸起（这次首次发现）。后两种声音更连续，更能干扰声呐。\n研究测了143种天蛾，77种会发超声；这招至少独立演化了4次，最多7次，大约发生在500万到3000万年前。改到白天活动的天蛾，反而把这套装备弄丢了。\n\n参考：Masonick et al. (2026) Proceedings of the Royal Society B, doi:10.1098/rspb.2026.2303；Science News 2026-11-04 报道\n\n #超声波 #演化 #动物冷知识 #科普 #Vibe知识大赏",
+              "ItemTitle": "蝙蝠追来，这只蛾子只要尾巴一刮"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7704255779251533395/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oM5BM8gWKgf7MVrQBzfQA7DOBJ1WIgceVyb4RH",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM5BM8gWKgf7MVrQBzfQA7DOBJ1WIgceVyb4RH~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM5BM8gWKgf7MVrQBzfQA7DOBJ1WIgceVyb4RH~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM5BM8gWKgf7MVrQBzfQA7DOBJ1WIgceVyb4RH~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 68,
+              "ShareCountI64": 3,
+              "CollectCount": 58
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7703786606676169701,
+              "CreateTime": 1793677595,
+              "GroupId": 7703786606676169701,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "两栖动物不能下海？ 现存8000多种两栖动物，没有一种完全生活在海里，因为它们的皮肤又薄又透，要靠皮肤呼吸和喝水。\n贵州出土的两具晚三叠世骨架 Gerrothorax maritimus，身长近1米、扁得像圆盘，全身披着骨质盔甲。科学家推测：盔甲挡住皮肤吸水，它改用嘴喝海水，再用鳃把盐滤掉，平时趴在海底张嘴吸食猎物。\n证据：手指骨都保存完好，说明尸体没漂远；骨头里的锶同位素和当年海水一致。 \n参考：Nature Ecology & Evolution (2026)；UC Davis 新闻稿 2026-11-02（Motani 等） \n#古生物 #两栖动物 #冷知识 #科普 #Vibe知识大赏",
+              "Caption": "现存8000多种两栖动物，没有一种完全生活在海里，因为它们的皮肤又薄又透，要靠皮肤呼吸和喝水。\n贵州出土的两具晚三叠世骨架 Gerrothorax maritimus，身长近1米、扁得像圆盘，全身披着骨质盔甲。科学家推测：盔甲挡住皮肤吸水，它改用嘴喝海水，再用鳃把盐滤掉，平时趴在海底张嘴吸食猎物。\n证据：手指骨都保存完好，说明尸体没漂远；骨头里的锶同位素和当年海水一致。\n\n参考：Nature Ecology & Evolution (2026)；UC Davis 新闻稿 2026-11-02（Motani 等）\n\n#古生物 #两栖动物 #冷知识 #科普 #Vibe知识大赏",
+              "ItemTitle": "两栖动物不能下海？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7703786606676169701/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oor0J1eG8QC97HVBBWh4f0srpCRAYIH7LDeVgg",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oor0J1eG8QC97HVBBWh4f0srpCRAYIH7LDeVgg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oor0J1eG8QC97HVBBWh4f0srpCRAYIH7LDeVgg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oor0J1eG8QC97HVBBWh4f0srpCRAYIH7LDeVgg~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 6,
+              "DiggCountI64": 117,
+              "ShareCountI64": 4,
+              "CollectCount": 86
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7703786366920482747,
+              "CreateTime": 1793677538,
+              "GroupId": 7703786366920482747,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "它叫“炎魔”，却是只住在人造隧道里的蟋蟀 这是一个新物种 Dolichopoda balrogi，名字来自《魔戒》里的炎魔，可它完全无害：棕色身体，又长又弯的腿能抓住墙壁，还能倒挂在洞顶。\n同属已有68种，其中51种在希腊。这类穴居蟋蟀常常只住在一个洞里，湿度一变就可能受威胁。 \n参考：Journal of Orthoptera Research (2026)，Kalaentzis 等 \n#新物种  #魔戒 #冷知识 #科普 #Vibe知识大赏",
+              "Caption": "这是一个新物种 Dolichopoda balrogi，名字来自《魔戒》里的炎魔，可它完全无害：棕色身体，又长又弯的腿能抓住墙壁，还能倒挂在洞顶。\n同属已有68种，其中51种在希腊。这类穴居蟋蟀常常只住在一个洞里，湿度一变就可能受威胁。\n\n参考：Journal of Orthoptera Research (2026)，Kalaentzis 等\n\n#新物种  #魔戒 #冷知识 #科普 #Vibe知识大赏",
+              "ItemTitle": "它叫“炎魔”，却是只住在人造隧道里的蟋蟀"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7703786366920482747/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oA1AlnF66EDhxpAAiI3wf5EfqpIF9VkEe1OVWC",
+                "UrlList": [
+                  "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oA1AlnF66EDhxpAAiI3wf5EfqpIF9VkEe1OVWC~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oA1AlnF66EDhxpAAiI3wf5EfqpIF9VkEe1OVWC~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oA1AlnF66EDhxpAAiI3wf5EfqpIF9VkEe1OVWC~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 4,
+              "DiggCountI64": 49,
+              "ShareCountI64": 2,
+              "CollectCount": 39
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7703595438163685302,
+              "CreateTime": 1793633084,
+              "GroupId": 7703595438163685302,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "树也有“肌肉”？ 参考：Caulus 等 (2026) New Phytologist；INRAE 新闻稿 2026-09-02 \n#植物 #树 #冷知识 #科普  #Vibe知识大赏",
+              "Caption": "参考：Caulus 等 (2026) New Phytologist；INRAE 新闻稿 2026-09-02\n\n#植物 #树 #冷知识 #科普  #Vibe知识大赏",
+              "ItemTitle": "树也有“肌肉”？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7703595438163685302/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/ogzMguIIEJgVd20eUqLQoSXe6zYNEBAeGDV7Al",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogzMguIIEJgVd20eUqLQoSXe6zYNEBAeGDV7Al~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogzMguIIEJgVd20eUqLQoSXe6zYNEBAeGDV7Al~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogzMguIIEJgVd20eUqLQoSXe6zYNEBAeGDV7Al~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 0,
+              "DiggCountI64": 56,
+              "ShareCountI64": 4,
+              "CollectCount": 25
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7703474747724202963,
+              "CreateTime": 1793604984,
+              "GroupId": 7703474747724202963,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "来自地狱的鸡？ 它叫地狱鸡（Infernogallus jamesi），火鸡那么大，没有牙，长着鹦鹉一样的喙。\n颌部肌肉能前后嚼、下巴能往前滑、喙上有一道道脊和沟，三件“工具”凑齐，让它成了第一只确认吃水果的恐龙。\n今天的鹦鹉和海龟只有其中一部分，三样全有的动物，现在找不到。 \n参考：Funston 等 (2026) Nature Communications；路透社 2026-10-27 报道 \n#恐龙  #古生物 #冷知识 #科普  #Vibe知识大赏",
+              "Caption": "它叫地狱鸡（Infernogallus jamesi），火鸡那么大，没有牙，长着鹦鹉一样的喙。\n颌部肌肉能前后嚼、下巴能往前滑、喙上有一道道脊和沟，三件“工具”凑齐，让它成了第一只确认吃水果的恐龙。\n今天的鹦鹉和海龟只有其中一部分，三样全有的动物，现在找不到。\n\n参考：Funston 等 (2026) Nature Communications；路透社 2026-10-27 报道\n\n#恐龙  #古生物 #冷知识 #科普  #Vibe知识大赏",
+              "ItemTitle": "来自地狱的鸡？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7703474747724202963/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/ooeqcx0l7AJkA9FJwEFb6PoD9fYrsXDEEABboI",
+                "UrlList": [
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooeqcx0l7AJkA9FJwEFb6PoD9fYrsXDEEABboI~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooeqcx0l7AJkA9FJwEFb6PoD9fYrsXDEEABboI~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooeqcx0l7AJkA9FJwEFb6PoD9fYrsXDEEABboI~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 115,
+              "ShareCountI64": 6,
+              "CollectCount": 98
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7703211773054803877,
+              "CreateTime": 1793543756,
+              "GroupId": 7703211773054803877,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "涨潮全淹，它家却一滴水不进？ 2023 年，科学家天黑后在毛里求斯外海一个只有 1 公顷的小岛上翻岩缝，洞里突然伸出一对长腿，他当场尖叫——这就是 2026 年 4 月刚被正式命名的新种：毛里求斯潮间带活板门蛛 Idioctis marevallum。\n它是捕鸟蛛的亲戚，却住在潮间带的岩石管道里，家每天涨潮都会被海水淹没；研究者往巢上浇了约 20 秒海水，打开一看，里面没有积水。\n秘诀有两个：用蛛丝、沙子和藻类做成的硬币大小的门，加上被淹时蜘蛛从里面把门往下拉紧；目前全世界只在两座小岛上找到它，加起来大约两个篮球场大。 \n参考文献：\nSherwood D., Cole N. C., … Tercel M. P. T. G. (2026). Contributions to the knowledge of Mauritian araneofauna: new records and description of a remarkable new species of intertidal trapdoor spider. Arachnology, 20(4), 608–622. DOI: 10.13156/arac.2026.20.4.18 \n #新物种  #活板门蛛  #动物冷知识 #科普 #涨知识",
+              "Caption": "2023 年，科学家天黑后在毛里求斯外海一个只有 1 公顷的小岛上翻岩缝，洞里突然伸出一对长腿，他当场尖叫——这就是 2026 年 4 月刚被正式命名的新种：毛里求斯潮间带活板门蛛 Idioctis marevallum。\n它是捕鸟蛛的亲戚，却住在潮间带的岩石管道里，家每天涨潮都会被海水淹没；研究者往巢上浇了约 20 秒海水，打开一看，里面没有积水。\n秘诀有两个：用蛛丝、沙子和藻类做成的硬币大小的门，加上被淹时蜘蛛从里面把门往下拉紧；目前全世界只在两座小岛上找到它，加起来大约两个篮球场大。\n\n参考文献：\nSherwood D., Cole N. C., … Tercel M. P. T. G. (2026). Contributions to the knowledge of Mauritian araneofauna: new records and description of a remarkable new species of intertidal trapdoor spider. Arachnology, 20(4), 608–622. DOI: 10.13156/arac.2026.20.4.18\n\n #新物种  #活板门蛛  #动物冷知识 #科普 #涨知识",
+              "ItemTitle": "涨潮全淹，它家却一滴水不进？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7703211773054803877/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/o8EireC10cnTciHR3EDBkwAAetEfAKM9DI9pi6",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8EireC10cnTciHR3EDBkwAAetEfAKM9DI9pi6~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8EireC10cnTciHR3EDBkwAAetEfAKM9DI9pi6~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8EireC10cnTciHR3EDBkwAAetEfAKM9DI9pi6~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 89,
+              "ShareCountI64": 8,
+              "CollectCount": 54
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7703084875029618617,
+              "CreateTime": 1793514210,
+              "GroupId": 7703084875029618617,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "一个圆洞，破了7.5万年的命案 伊拉克沙尼达尔洞穴近 8 米深处，一个尼安德特人的肩胛骨几乎完好，只有一个 15 毫米的圆洞。\n圆洞指向木矛，斜边说明矛从前胸穿到背后，碎骨片说明它从上往下刺，路线经过心脏附近。\n可他生前脸被重击过、门牙裂成两半，牙结石说明他又活了至少一年——是同伴照顾他活下来的。 \n参考文献：\nPomeroy E. et al. (2026). Evidence for funerary behaviour and lethal trauma in a new Neanderthal individual from Shanidar Cave. Scientific Reports, 16(1). DOI: 10.1038/s41598-026-69193-z \n标签：\n#尼安德特人 #考古  #破案 #科普  #Vibe知识大赏",
+              "Caption": "伊拉克沙尼达尔洞穴近 8 米深处，一个尼安德特人的肩胛骨几乎完好，只有一个 15 毫米的圆洞。\n圆洞指向木矛，斜边说明矛从前胸穿到背后，碎骨片说明它从上往下刺，路线经过心脏附近。\n可他生前脸被重击过、门牙裂成两半，牙结石说明他又活了至少一年——是同伴照顾他活下来的。\n\n参考文献：\nPomeroy E. et al. (2026). Evidence for funerary behaviour and lethal trauma in a new Neanderthal individual from Shanidar Cave. Scientific Reports, 16(1). DOI: 10.1038/s41598-026-69193-z\n\n标签：\n#尼安德特人 #考古  #破案 #科普  #Vibe知识大赏",
+              "ItemTitle": "一个圆洞，破了7.5万年的命案"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7703084875029618617/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/okGmGQfBQDLzWIIlue72BGYJOUkSbgsKBeAOLV",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/okGmGQfBQDLzWIIlue72BGYJOUkSbgsKBeAOLV~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/okGmGQfBQDLzWIIlue72BGYJOUkSbgsKBeAOLV~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okGmGQfBQDLzWIIlue72BGYJOUkSbgsKBeAOLV~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 1,
+              "DiggCountI64": 116,
+              "ShareCountI64": 1,
+              "CollectCount": 48
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7702863368441303995,
+              "CreateTime": 1793462636,
+              "GroupId": 7702863368441303995,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "有毒的火蝾螈，一照紫外灯居然会发光？ Vibe知识大赏 \n欧洲火蝾螈的毒液被研究了几十年，却没人发现它在紫外灯下会发绿光。\n它的毒液离开身体24小时后还在发光。\n这是借光再发光的“荧光”，不是萤火虫那种自己点灯，用途目前还只是猜想。 \n参考文献：Burriel-Carranza B. et al. (2026) Royal Society Open Science 13(5). DOI: 10.1098/rsos.251991 \n#科普 #万圣节 #两栖动物 #生物荧光 #涨知识",
+              "Caption": "Vibe知识大赏\n\n欧洲火蝾螈的毒液被研究了几十年，却没人发现它在紫外灯下会发绿光。\n它的毒液离开身体24小时后还在发光。\n这是借光再发光的“荧光”，不是萤火虫那种自己点灯，用途目前还只是猜想。\n\n参考文献：Burriel-Carranza B. et al. (2026) Royal Society Open Science 13(5). DOI: 10.1098/rsos.251991\n\n#科普 #万圣节 #两栖动物 #生物荧光 #涨知识",
+              "ItemTitle": "有毒的火蝾螈，一照紫外灯居然会发光？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7702863368441303995/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/oUaAAsu7YGBViWkEwRmYMh9dPMEIAPiMRXKVM",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUaAAsu7YGBViWkEwRmYMh9dPMEIAPiMRXKVM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUaAAsu7YGBViWkEwRmYMh9dPMEIAPiMRXKVM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUaAAsu7YGBViWkEwRmYMh9dPMEIAPiMRXKVM~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 71,
+              "ShareCountI64": 10,
+              "CollectCount": 52
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7702863185653016570,
+              "CreateTime": 1793462594,
+              "GroupId": 7702863185653016570,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "这条“海马”是冒牌货？ Vibe知识大赏 \n它有马头、卷尾巴、育儿袋，却根本不是海马。\nCT扫描发现它没有海马的腹部骨笼和头冠，DNA也证明它自成一个新属。\n全世界只有7个标本，从没人见过活的。 \n参考文献：Short G., Harasti D. et al. (2026) Journal of Lost Species. DOI: 10.66264/y1ffbcwb \n#科普 #海洋生物 #海马 #趋同演化 #新物种",
+              "Caption": "Vibe知识大赏\n\n它有马头、卷尾巴、育儿袋，却根本不是海马。\nCT扫描发现它没有海马的腹部骨笼和头冠，DNA也证明它自成一个新属。\n全世界只有7个标本，从没人见过活的。\n\n参考文献：Short G., Harasti D. et al. (2026) Journal of Lost Species. DOI: 10.66264/y1ffbcwb\n\n#科普 #海洋生物 #海马 #趋同演化 #新物种",
+              "ItemTitle": "这条“海马”是冒牌货？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7702863185653016570/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 960,
+                "Uri": "tos-cn-p-0015c000-ce/owwAacAboiPmACe8816QeSwtiiE9fEzBImEUHX",
+                "UrlList": [
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/owwAacAboiPmACe8816QeSwtiiE9fEzBImEUHX~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/owwAacAboiPmACe8816QeSwtiiE9fEzBImEUHX~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/owwAacAboiPmACe8816QeSwtiiE9fEzBImEUHX~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 163,
+              "DiggCountI64": 20393,
+              "ShareCountI64": 1258,
+              "CollectCount": 2991
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7702862973970524793,
+              "CreateTime": 1793462544,
+              "GroupId": 7702862973970524793,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "蛇滚起来比爬快4倍，头却一动不动？ Vibe知识大赏 \n东南亚的矮苇蛇遇到危险，会把自己卷成轮子滚着逃，最快每秒3.69米。\n奇怪的是，身体疯狂打转，头却一直朝前、高度几乎不变。\n秘诀是分区控制：身体负责转，头负责稳。 \n参考文献：Kojima Y. et al. (2026) Current Biology 36(20): R1061. DOI: 10.1016/j.cub.2026.08.057 \n#科普 #动物冷知识 #蛇 #生物力学 #涨知识",
+              "Caption": "Vibe知识大赏\n\n东南亚的矮苇蛇遇到危险，会把自己卷成轮子滚着逃，最快每秒3.69米。\n奇怪的是，身体疯狂打转，头却一直朝前、高度几乎不变。\n秘诀是分区控制：身体负责转，头负责稳。\n\n参考文献：Kojima Y. et al. (2026) Current Biology 36(20): R1061. DOI: 10.1016/j.cub.2026.08.057\n\n#科普 #动物冷知识 #蛇 #生物力学 #涨知识",
+              "ItemTitle": "蛇滚起来比爬快4倍，头却一动不动？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7702862973970524793/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/oUeEQAAvqDELLGnmExFEwEDOA5A9R5AIEafWeh",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUeEQAAvqDELLGnmExFEwEDOA5A9R5AIEafWeh~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUeEQAAvqDELLGnmExFEwEDOA5A9R5AIEafWeh~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUeEQAAvqDELLGnmExFEwEDOA5A9R5AIEafWeh~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 2,
+              "DiggCountI64": 43,
+              "ShareCountI64": 3,
+              "CollectCount": 27
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7701552646259468133,
+              "CreateTime": 1793157460,
+              "GroupId": 7701552646259468133,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "穿鞋会改造你的骨头？ 脚踝里的距骨承担全身重量，内部的骨小梁像埃菲尔铁塔的支架，会跟着受力方式重新排列。\n苝加哥大学团队用微 CT 扫描了 40 个常穿鞋的人和 16 个常年赤脚的人：穿鞋者的支架堆在后侧和靠大脚趾一侧，赤脚者则堆在前侧，可能来自爬树和下蹲。\n这不是说穿鞋有害，而是说明骨头一辈子都在记录你怎么走路，也帮科学家读懂古人类化石。 \n参考文献：\nFarrell H.N. et al. (2026). The impact of footwear on human talar trabecular architecture. Journal of Anatomy. DOI: 10.1111/joa.70236 \n标签：\n #人体奥秘 #冷知识 #科普 #Vibe知识大赏#逻辑思维题",
+              "Caption": "脚踝里的距骨承担全身重量，内部的骨小梁像埃菲尔铁塔的支架，会跟着受力方式重新排列。\n苝加哥大学团队用微 CT 扫描了 40 个常穿鞋的人和 16 个常年赤脚的人：穿鞋者的支架堆在后侧和靠大脚趾一侧，赤脚者则堆在前侧，可能来自爬树和下蹲。\n这不是说穿鞋有害，而是说明骨头一辈子都在记录你怎么走路，也帮科学家读懂古人类化石。\n\n参考文献：\nFarrell H.N. et al. (2026). The impact of footwear on human talar trabecular architecture. Journal of Anatomy. DOI: 10.1111/joa.70236\n\n标签：\n #人体奥秘 #冷知识 #科普 #Vibe知识大赏#逻辑思维题",
+              "ItemTitle": "穿鞋会改造你的骨头？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7701552646259468133/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/o4VIJivEaDUMGFEEFDgqArPBAAA2uhqvapAiB",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4VIJivEaDUMGFEEFDgqArPBAAA2uhqvapAiB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4VIJivEaDUMGFEEFDgqArPBAAA2uhqvapAiB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/o4VIJivEaDUMGFEEFDgqArPBAAA2uhqvapAiB~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 5,
+              "DiggCountI64": 70,
+              "ShareCountI64": 8,
+              "CollectCount": 33
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7701536407702103653,
+              "CreateTime": 1793153679,
+              "GroupId": 7701536407702103653,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "9900万年前，蜥蜴就会断尾逃命？ 缅甸北部一块只有 18 毫米的琥珀里，封着一截约 9900 万年前脱落的蜥蜴尾巴，多年来一直被当成小树枝。\n微 CT 扫描显示，断口有一圈花瓣样的肌肉，断面干净对称，和今天蜥蜴主动断尾一样，是保存最好的断尾直接化石证据。\n它属于哪类蜥蜴、为什么断尾、后来活没活下来，都还是谜。 \n参考文献：\nNasser A. et al. (2026). Direct fossil evidence of caudal autotomy in a Cretaceous lizard. Palaeontologia Electronica. DOI: 10.26879/1706 \n标签：\n#蜥蜴 #动物保命术 #冷知识 #科普 #Vibe知识大赏",
+              "Caption": "缅甸北部一块只有 18 毫米的琥珀里，封着一截约 9900 万年前脱落的蜥蜴尾巴，多年来一直被当成小树枝。\n微 CT 扫描显示，断口有一圈花瓣样的肌肉，断面干净对称，和今天蜥蜴主动断尾一样，是保存最好的断尾直接化石证据。\n它属于哪类蜥蜴、为什么断尾、后来活没活下来，都还是谜。\n\n参考文献：\nNasser A. et al. (2026). Direct fossil evidence of caudal autotomy in a Cretaceous lizard. Palaeontologia Electronica. DOI: 10.26879/1706\n\n标签：\n#蜥蜴 #动物保命术 #冷知识 #科普 #Vibe知识大赏",
+              "ItemTitle": "9900万年前，蜥蜴就会断尾逃命？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7701536407702103653/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/osVAQrhubFfErAL7XJcI2o0AAwBfg5eDDUWGIW",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/osVAQrhubFfErAL7XJcI2o0AAwBfg5eDDUWGIW~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/osVAQrhubFfErAL7XJcI2o0AAwBfg5eDDUWGIW~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osVAQrhubFfErAL7XJcI2o0AAwBfg5eDDUWGIW~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 4,
+              "DiggCountI64": 126,
+              "ShareCountI64": 14,
+              "CollectCount": 78
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7701307322609821419,
+              "CreateTime": 1793100341,
+              "GroupId": 7701307322609821419,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "云南森林钻出半米高的“菌中霸王龙”！ 中国科学院昆明植物研究所在云南森林里发现一种巨型真菌，子座最高 50 厘米，最大一个重 2.2 公斤，是子囊菌门里记录到的最大子座。\n它跟已知的科都对不上，科学家为它新建了“滇菌科”，学名霸王滇菌 Dianjunus rex，“滇”取自古滇国，rex 和霸王龙同一个词。\n分子钟推算这个家族约 6500 万年前出现，正好在恐龙大灭绝之后；科学家猜它先住在活树里，等树死了才冒出来。 \n参考文献：\nYu F. et al. (2026). Unearthing a fungal giant: Dianjunaceae fam. nov., a novel Paleocene lineage of Xylariales harboring Dianjunus rex gen. et sp. nov. Frontiers in Fungal Biology, 7:1940464. DOI: 10.3389/ffunb.2026.1940464\n中国科学院昆明植物研究所新闻稿（2026-10-15） \n标签：\n#霸王滇菌  #云南 #野生菌 #新物种  #Vibe知识大赏",
+              "Caption": "中国科学院昆明植物研究所在云南森林里发现一种巨型真菌，子座最高 50 厘米，最大一个重 2.2 公斤，是子囊菌门里记录到的最大子座。\n它跟已知的科都对不上，科学家为它新建了“滇菌科”，学名霸王滇菌 Dianjunus rex，“滇”取自古滇国，rex 和霸王龙同一个词。\n分子钟推算这个家族约 6500 万年前出现，正好在恐龙大灭绝之后；科学家猜它先住在活树里，等树死了才冒出来。\n\n参考文献：\nYu F. et al. (2026). Unearthing a fungal giant: Dianjunaceae fam. nov., a novel Paleocene lineage of Xylariales harboring Dianjunus rex gen. et sp. nov. Frontiers in Fungal Biology, 7:1940464. DOI: 10.3389/ffunb.2026.1940464\n中国科学院昆明植物研究所新闻稿（2026-10-15）\n\n标签：\n#霸王滇菌  #云南 #野生菌 #新物种  #Vibe知识大赏",
+              "ItemTitle": "云南森林钻出半米高的“菌中霸王龙”！"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": false
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7701307322609821419/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/oAjDEMiNAZnZYTlgEABAIUc6e41wiCDAAEiSf2",
+                "UrlList": [
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAjDEMiNAZnZYTlgEABAIUc6e41wiCDAAEiSf2~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAjDEMiNAZnZYTlgEABAIUc6e41wiCDAAEiSf2~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAjDEMiNAZnZYTlgEABAIUc6e41wiCDAAEiSf2~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 6,
+              "DiggCountI64": 433,
+              "ShareCountI64": 52,
+              "CollectCount": 429
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7701294204602217913,
+              "CreateTime": 1793097287,
+              "GroupId": 7701294204602217913,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "蜘蛛睡着会抽腿、眼珠乱转？ Vibe知识大赏：\n德国波恩大学盯着缤纷跳蛛过了很多个夜晚：它们睡前会把 8 条腿挨个擦一遍，再倒挂在丝做的小吊床上入睡。\n判断睡眠的 5 条标准它全部通过：姿势固定、一动不动、更难叫醒、按昼夜规律、缺觉会补觉。\n更神奇的是，它的睡眠分两个阶段，其中一段像 REM：腿蜷起抽动，眼里的视网膜管左右乱转。至于是不是在做梦，研究者说还不知道。 \n参考文献：\nGeiger N. & Rößler D. C. (2026). PNAS. doi:10.1073/pnas.2618030123 \n标签：\n#蜘蛛 #做梦 #科普 #涨知识 #Vibe知识大赏",
+              "Caption": "Vibe知识大赏：\n德国波恩大学盯着缤纷跳蛛过了很多个夜晚：它们睡前会把 8 条腿挨个擦一遍，再倒挂在丝做的小吊床上入睡。\n判断睡眠的 5 条标准它全部通过：姿势固定、一动不动、更难叫醒、按昼夜规律、缺觉会补觉。\n更神奇的是，它的睡眠分两个阶段，其中一段像 REM：腿蜷起抽动，眼里的视网膜管左右乱转。至于是不是在做梦，研究者说还不知道。\n\n参考文献：\nGeiger N. & Rößler D. C. (2026). PNAS. doi:10.1073/pnas.2618030123\n\n标签：\n#蜘蛛 #做梦 #科普 #涨知识 #Vibe知识大赏",
+              "ItemTitle": "蜘蛛睡着会抽腿、眼珠乱转？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7701294204602217913/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/oceVGe7HBaGwlABIWfLyLIAkJsAxQgFbPnAQoA",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oceVGe7HBaGwlABIWfLyLIAkJsAxQgFbPnAQoA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p3-sign.douyinpic.com/tos-cn-i-0813c000-ce/oceVGe7HBaGwlABIWfLyLIAkJsAxQgFbPnAQoA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oceVGe7HBaGwlABIWfLyLIAkJsAxQgFbPnAQoA~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 10,
+              "DiggCountI64": 258,
+              "ShareCountI64": 42,
+              "CollectCount": 91
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7700969864223478714,
+              "CreateTime": 1793021771,
+              "GroupId": 7700969864223478714,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "吃了没炒熟的见手青，真的会看见一群小人？ 云南人吃菌子“见小人”，远在菲律宾、新几内亚的人也看见过：3 到 30 厘米高，几十上百个，九成像精灵和小丑。\n2026 年，美国犹他大学测了 DNA，发现中国和菲律宾让人“见小人”的是同一种菌，Lanmaoa asiatica。可它里面没有裸盖菇素，也没有任何已知的致幻成分，真正起作用的分子到现在还没找到。\n视频只讲科学，不是让你去试：野生菌一定要炒熟炒透，吃完不舒服马上就医。 \n参考文献：\nDomnauer C., Dentinger B.T.M. Mycologia 118(4):732 (2026). DOI: 10.1080/00275514.2026.2670968\nUniversity of Utah / ScienceDaily, 2026-10-25 \n标签：\n#见手青#冷知识#科普 #见手青野生菌",
+              "Caption": "云南人吃菌子“见小人”，远在菲律宾、新几内亚的人也看见过：3 到 30 厘米高，几十上百个，九成像精灵和小丑。\n2026 年，美国犹他大学测了 DNA，发现中国和菲律宾让人“见小人”的是同一种菌，Lanmaoa asiatica。可它里面没有裸盖菇素，也没有任何已知的致幻成分，真正起作用的分子到现在还没找到。\n视频只讲科学，不是让你去试：野生菌一定要炒熟炒透，吃完不舒服马上就医。\n\n参考文献：\nDomnauer C., Dentinger B.T.M. Mycologia 118(4):732 (2026). DOI: 10.1080/00275514.2026.2670968\nUniversity of Utah / ScienceDaily, 2026-10-25\n\n标签：\n#见手青#冷知识#科普 #见手青野生菌",
+              "ItemTitle": "吃了没炒熟的见手青，真的会看见一群小人？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7700969864223478714/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/oUQAeVBBQEqAeg7NpEgANLIJ6rGKYvAPqeMTp8",
+                "UrlList": [
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUQAeVBBQEqAeg7NpEgANLIJ6rGKYvAPqeMTp8~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUQAeVBBQEqAeg7NpEgANLIJ6rGKYvAPqeMTp8~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUQAeVBBQEqAeg7NpEgANLIJ6rGKYvAPqeMTp8~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 82,
+              "ShareCountI64": 13,
+              "CollectCount": 58
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        },
+        {
+          "ItemInfo": {
+            "BaseInfo": {
+              "Id": 7700900151091814117,
+              "CreateTime": 1793005539,
+              "GroupId": 7700900151091814117,
+              "OpenUserId": "[REDACTED]",
+              "Desc": "为什么第一口奶茶最好喝？ 第一口奶茶快乐爆表，喝到第五杯却只想拿开。经济学家给这个规律起了名字，叫“边际效用递减”。它能解释你为什么吃巧克力会吃到想吐，为什么水比钻石便宜，也能解释为什么中了彩票的人并没有更快乐。 \n参考：\n• Small et al. 2001, Brain 124:1720\n• Brickman et al. 1978, JPSP 36:917\n• Adam Smith《国富论》1776 \n#Vibe知识大赏 #经济学 #边际效用 #双11 #涨知识",
+              "Caption": "第一口奶茶快乐爆表，喝到第五杯却只想拿开。经济学家给这个规律起了名字，叫“边际效用递减”。它能解释你为什么吃巧克力会吃到想吐，为什么水比钻石便宜，也能解释为什么中了彩票的人并没有更快乐。\n\n参考：\n• Small et al. 2001, Brain 124:1720\n• Brickman et al. 1978, JPSP 36:917\n• Adam Smith《国富论》1776\n\n#Vibe知识大赏 #经济学 #边际效用 #双11 #涨知识",
+              "ItemTitle": "为什么第一口奶茶最好喝？"
+            },
+            "MarkerInfo": {
+              "IsCollected": false
+            },
+            "StatusInfo": {
+              "IsUserDigged": true
+            },
+            "ShareInfo": {
+              "Url": "https://www.iesdouyin.com/share/video/7700900151091814117/"
+            },
+            "VideoInfo": {
+              "Cover": {
+                "Width": 540,
+                "Height": 719,
+                "Uri": "tos-cn-i-0813c000-ce/ooIAg89ei0pQ7fB7DLvVFAL9sAhGSNgJAdCKeE",
+                "UrlList": [
+                  "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooIAg89ei0pQ7fB7DLvVFAL9sAhGSNgJAdCKeE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooIAg89ei0pQ7fB7DLvVFAL9sAhGSNgJAdCKeE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg",
+                  "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/ooIAg89ei0pQ7fB7DLvVFAL9sAhGSNgJAdCKeE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg"
+                ]
+              }
+            },
+            "StatisticsInfo": {
+              "CommentCountI64": 3,
+              "DiggCountI64": 57,
+              "ShareCountI64": 7,
+              "CollectCount": 32
+            }
+          },
+          "RelatedUserInfo": {
+            "related-user-1": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            },
+            "related-user-2": {
+              "BaseInfo": {
+                "OpenId": "_000_P1yXOjafzXC2yovZ87Mdhup0jwh6anN",
+                "ShortId": 48733585840,
+                "Nickname": "我曲奇怪了🍪",
+                "Signature": "",
+                "OpenUniqueId": "[REDACTED]"
+              }
+            }
+          }
+        }
+      ],
+      "FilterReason": {}
+    }
+  },
+  "meta": {
+    "schema_version": "1"
+  }
+}

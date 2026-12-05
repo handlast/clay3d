@@ -1,0 +1,194 @@
+{
+  "snapshot_id": "2026-12-05",
+  "generated_at": "2026-12-05T06:24:41.541Z",
+  "repository": {
+    "url": "https://github.com/handlast/clay3d",
+    "visibility_at_collection": "PUBLIC"
+  },
+  "source": {
+    "cli": "douyin-open-cli 1.0.12 via project-local wrapper",
+    "collection_commands": [
+      "video list",
+      "video text"
+    ],
+    "collected_at": "2026-12-05T06:10:59.628Z",
+    "text_fetched_at": "2026-12-05T06:17:26.360Z"
+  },
+  "account": {
+    "nickname": "我曲奇怪了🍪",
+    "short_id": 48733585840,
+    "signature": ""
+  },
+  "pagination": {
+    "page_count": 3,
+    "returned_records": 76,
+    "unique_work_count": 76,
+    "duplicate_records": [],
+    "reached_has_more_false": true,
+    "pages": [
+      {
+        "page": 1,
+        "requested_max_time": null,
+        "returned_count": 29,
+        "has_more": true,
+        "cursor": "1794237077000",
+        "filter_reason": {},
+        "sanitized_file": "raw/pages/page-001.json"
+      },
+      {
+        "page": 2,
+        "requested_max_time": "1794237077000",
+        "returned_count": 30,
+        "has_more": true,
+        "cursor": "1793005539000",
+        "filter_reason": {},
+        "sanitized_file": "raw/pages/page-002.json"
+      },
+      {
+        "page": 3,
+        "requested_max_time": "1793005539000",
+        "returned_count": 17,
+        "has_more": false,
+        "cursor": "1792163790000",
+        "filter_reason": {},
+        "sanitized_file": "raw/pages/page-003.json"
+      }
+    ]
+  },
+  "text_status": {
+    "success": 74,
+    "empty": 1,
+    "failed": 1,
+    "cached": 75
+  },
+  "empty_text_item_ids": [
+    "7713946426405595813"
+  ],
+  "failed_text_items": [
+    {
+      "item_id": "7702862973970524793",
+      "title": "蛇滚起来比爬快4倍，头却一动不动？",
+      "log_id": "20261205141723CFA049178ABDF94F17FA",
+      "error_code": "API_ERROR",
+      "error_message": "err_no=28001007 message=item_id not available logid=20261205141723CFA049178ABDF94F17FA"
+    }
+  ],
+  "availability": [
+    {
+      "requested": "全部作品列表",
+      "status": "available",
+      "detail": "76 条唯一作品，分页已到 HasMore=false"
+    },
+    {
+      "requested": "作品标题、完整描述、Caption",
+      "status": "available",
+      "detail": "逐篇写入 works.json、works-content.csv 和 WORKS.md"
+    },
+    {
+      "requested": "作品视频文本",
+      "status": "partial",
+      "detail": "74 条成功、1 条为空、1 条 item_id not available"
+    },
+    {
+      "requested": "发布时间、封面、公开分享链接",
+      "status": "available",
+      "detail": "分享链接与图片 URL 已移除查询参数，避免保留签名参数"
+    },
+    {
+      "requested": "点赞、评论、分享、收藏",
+      "status": "available",
+      "detail": "均为采集时点的作品累计值"
+    },
+    {
+      "requested": "播放量、曝光量、完播率、互动率",
+      "status": "unavailable",
+      "detail": "当前授权 CLI 的 video list 响应不含曝光/播放分母，无法计算平台互动率"
+    },
+    {
+      "requested": "粉丝总量、新增关注、取消关注、净增粉",
+      "status": "unavailable",
+      "detail": "当前 CLI 没有粉丝时间序列或账号分析命令"
+    },
+    {
+      "requested": "涨粉率、掉粉率",
+      "status": "unavailable",
+      "detail": "缺少期初/期末粉丝数和关注/取关分子，不能可靠计算"
+    },
+    {
+      "requested": "粉丝来源渠道",
+      "status": "unavailable",
+      "detail": "当前 CLI 不返回推荐页、搜索、主页、关注页等来源拆分"
+    },
+    {
+      "requested": "互动用户明细与粉丝画像",
+      "status": "unavailable",
+      "detail": "接口只返回聚合计数，不返回用户级互动名单或画像"
+    }
+  ],
+  "checks": {
+    "unique_item_ids": true,
+    "work_count_matches_source": true,
+    "csv_summary_rows": 76,
+    "csv_content_rows": 76,
+    "markdown_work_sections": 76
+  },
+  "privacy_sanitization": {
+    "open_user_id": "redacted",
+    "open_unique_id": "redacted",
+    "http_url_query_strings": "removed everywhere, including URLs embedded in text",
+    "related_user_object_keys": "pseudonymized",
+    "authentication_material": "not included"
+  },
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 9102,
+      "sha256": "cd007b383e0803030b4a8ceef8d9fe40a4938d5fb3ca451d74ec70fd8de8c735"
+    },
+    {
+      "path": "WORKS.md",
+      "bytes": 418432,
+      "sha256": "0b5f11aed8cb6e105a71149c62d5f634050f7c707cdcc8980c3ebd07e9354f42"
+    },
+    {
+      "path": "works.json",
+      "bytes": 494352,
+      "sha256": "99bb8b41742564fb5c26f20fc39055b920f7d779f1805f63ec989acf56626c40"
+    },
+    {
+      "path": "works-summary.csv",
+      "bytes": 21205,
+      "sha256": "2948f19566936c1bd4e7b16178b278226eec9471217880a6954ce9ad57c80373"
+    },
+    {
+      "path": "works-content.csv",
+      "bytes": 360969,
+      "sha256": "e6ed306a3ea37801d483bed4b0153c4be27d2830c3ce89a40a6deebea37940f2"
+    },
+    {
+      "path": "hashtags.csv",
+      "bytes": 11013,
+      "sha256": "ba96e97b75ba7dcd7287452b0f4d63389ace5cc47d7c142584ae09d8829370c5"
+    },
+    {
+      "path": "raw/README.md",
+      "bytes": 492,
+      "sha256": "8ea0c7512a832539f17820b9494d2f71403acec623b1feb79d078741eea8f6f1"
+    },
+    {
+      "path": "raw/pages/page-001.json",
+      "bytes": 118429,
+      "sha256": "6cf416df4e296c7fafb46840b9d4fc73f316cda0e0a93720334d04cdd5571201"
+    },
+    {
+      "path": "raw/pages/page-002.json",
+      "bytes": 118650,
+      "sha256": "7b3bd1a8a3cf87c78cc742a213c6787df9af02b22b2779e7454e5d3d781a34cf"
+    },
+    {
+      "path": "raw/pages/page-003.json",
+      "bytes": 67201,
+      "sha256": "08e8f063728bf6b0ee2e9ce18e1d61c93b709a578a9e0032ed4e8cad6d944ab2"
+    }
+  ]
+}
